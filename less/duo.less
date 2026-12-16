@@ -107,6 +107,18 @@
         color: #fff !important;
     }
 
+    // Reality Fracture Commander
+    &.@{ss-prefix}-frc {
+        &::before {
+            content: @ss-glyph-frc-rarity;
+            width: 100%;
+        }
+        &::after {
+            content: @ss-glyph-frc-inner;
+            color: #fff !important;
+        }
+    }
+
     // Jumpstart: Historic Horizons
     &.@{ss-prefix}-j21::after {
         content: @ss-glyph-j21-inner;
@@ -142,6 +154,12 @@
     // Modern Horizons 3 Commander
     &.@{ss-prefix}-m3c::after {
         content: @ss-glyph-m3c-inner;
+        color: #fff !important;
+    }
+
+    // Mystery Booster Commander Edition
+    &.@{ss-prefix}-mbc::after {
+        content: @ss-glyph-mbc-inner;
         color: #fff !important;
     }
 
@@ -215,6 +233,18 @@
     &.@{ss-prefix}-tmt::after {
         content: @ss-glyph-tmt-inner;
         color: #fff !important;
+    }
+
+    // Star Trek Commander
+    &.@{ss-prefix}-trc {
+        &::before {
+            content: @ss-glyph-trc-rarity;
+            width: 100%;
+        }
+        &::after {
+            content: @ss-glyph-trc-inner;
+            color: #fff !important;
+        }
     }
 
     // Unfinity Acorns

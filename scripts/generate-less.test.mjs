@@ -24,6 +24,15 @@ test('generated mappings support custom prefixes, aliases, shared glyphs, and ma
     }
     assert.equal(mappings.get('.test-duo.test-mic::after'), 'ea23');
     assert.equal(mappings.get('.test-duo.test-voc::after'), 'ea24');
+    for (const [code, standalone, rarity, inner] of [
+        ['trc', 'ea26', 'ea27', 'ea28'],
+        ['frc', 'ea29', 'ea2a', 'ea2b'],
+        ['mbc', 'ea2c', undefined, 'ea2d'],
+    ]) {
+        assert.equal(mappings.get(`.test-${code}:before`), standalone);
+        assert.equal(mappings.get(`.test-duo.test-${code}::before`), rarity);
+        assert.equal(mappings.get(`.test-duo.test-${code}::after`), inner);
+    }
     assert.equal(mappings.get('.test-border.test-tmt::marker'), 'ea07');
 });
 

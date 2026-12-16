@@ -10,13 +10,14 @@ All notable changes to this project will be documented in this file.
 * Review DSK and FDN SVG files to make sure they're single layer, and update docs if needed
 
 
-## [3.20.0] 2026-09-28 Tooling updates, Star Trek
+## [3.20.0] 2026-12-16 Tooling updates, Star Trek
 
 ### Added
 
-* New `sets.json` icon manifest now drives the project! No more typing the saame thing 10 times! Keyrune now has a single source of truth for project/docs details that will make maintenance a lot easier going forward
-* Docs are now automatically generated based on the new icon manifest
-* New `glyph.less` contains all named variables mapping codepoints to set symbol layers; `border.less`, `duo.less`, and `icons.less` now all use these variables
+* Star Trek (TRK), Star Trek Commander (TRC), and Stardates (SDS) set symbols ([#299](https://github.com/andrewgioia/keyrune/issues/299))
+* Reality Fracture Commander (FRC) and Mystery Booster Commander Edition (MBC) set symbols ([#301](https://github.com/andrewgioia/keyrune/issues/301) and [#300](https://github.com/andrewgioia/keyrune/issues/300))
+* `.ss-duo` switches TRC and FRC from a combined symbol to separate rarity and white detail glyphs. MBC keeps its default glyph and adds white details.
+* The new `sets.json` manifest generates the icon reference, cheatsheet, default LESS mappings, and named glyph variables in `glyphs.less`.
 
 ### Changed
 
@@ -28,7 +29,7 @@ All notable changes to this project will be documented in this file.
 * Missing inner glyphs for MIC and VOC added now and documentation corrected for these
 * `package.json` errors fixed and file slightly reorganized
 * OTC inner glyph was incorrectly using SOC's, this is now corrected with `e9d3`
-* Many missing or incorrect symbols in the cheatsheet have been added or corrected following an audit
+* Many missing or incorrect symbols in the cheatsheet have been added or corrected following an audit ([#298](https://github.com/andrewgioia/keyrune/issues/298), [#302](https://github.com/andrewgioia/keyrune/issues/302), and [#303](https://github.com/andrewgioia/keyrune/issues/303))
 * J25 is fixed with proper glyphs for the border and rarity, and the old j25a alternate has been removed
 
 

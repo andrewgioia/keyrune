@@ -1415,6 +1415,15 @@
       }
     },
     {
+      "code": "trk",
+      "name": "Star Trek",
+      "group": "expansion",
+      "added": "3.20.0",
+      "glyphs": {
+        "default": "ea25"
+      }
+    },
+    {
       "code": "van",
       "name": "Vanguard",
       "group": "commander",
@@ -2090,6 +2099,48 @@
       }
     },
     {
+      "code": "mbc",
+      "name": "Mystery Booster Commander Edition",
+      "group": "commander",
+      "added": "3.20.0",
+      "glyphs": {
+        "default": "ea2c",
+        "inner": "ea2d"
+      },
+      "display": "Mystery Booster Commander",
+      "preview": {
+        "duo": true
+      }
+    },
+    {
+      "code": "frc",
+      "name": "Reality Fracture Commander",
+      "group": "commander",
+      "added": "3.20.0",
+      "glyphs": {
+        "default": "ea29",
+        "rarity": "ea2a",
+        "inner": "ea2b"
+      },
+      "preview": {
+        "duo": true
+      }
+    },
+    {
+      "code": "trc",
+      "name": "Star Trek Commander",
+      "group": "commander",
+      "added": "3.20.0",
+      "glyphs": {
+        "default": "ea26",
+        "rarity": "ea27",
+        "inner": "ea28"
+      },
+      "preview": {
+        "duo": true
+      }
+    },
+    {
       "code": "chr",
       "name": "Chronicles",
       "group": "reprint",
@@ -2424,6 +2475,15 @@
         "border": "ea00"
       },
       "display": "Stellar Sights"
+    },
+    {
+      "code": "sds",
+      "name": "Star Trek Stardates",
+      "group": "reprint",
+      "added": "3.20.0",
+      "glyphs": {
+        "default": "ea2e"
+      }
     },
     {
       "code": "por",

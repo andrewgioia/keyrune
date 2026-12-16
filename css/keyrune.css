@@ -115,6 +115,14 @@
   content: "\e9f7";
   color: #fff !important;
 }
+.ss-duo.ss-frc::before {
+  content: "\ea2a";
+  width: 100%;
+}
+.ss-duo.ss-frc::after {
+  content: "\ea2b";
+  color: #fff !important;
+}
 .ss-duo.ss-j21::after {
   content: "\e984";
 }
@@ -136,6 +144,10 @@
 }
 .ss-duo.ss-m3c::after {
   content: "\e9d1";
+  color: #fff !important;
+}
+.ss-duo.ss-mbc::after {
+  content: "\ea2d";
   color: #fff !important;
 }
 .ss-duo.ss-mic::after {
@@ -183,6 +195,14 @@
 }
 .ss-duo.ss-tmt::after {
   content: "\ea17";
+  color: #fff !important;
+}
+.ss-duo.ss-trc::before {
+  content: "\ea27";
+  width: 100%;
+}
+.ss-duo.ss-trc::after {
+  content: "\ea28";
   color: #fff !important;
 }
 .ss-duo.ss-una::after {
@@ -713,6 +733,9 @@
 .ss-fra:before {
   content: "\ea22";
 }
+.ss-trk:before {
+  content: "\ea25";
+}
 .ss-van:before {
   content: "\e655";
 }
@@ -900,6 +923,15 @@
 .ss-msc:before {
   content: "\ea1f";
 }
+.ss-mbc:before {
+  content: "\ea2c";
+}
+.ss-frc:before {
+  content: "\ea29";
+}
+.ss-trc:before {
+  content: "\ea26";
+}
 .ss-chr:before {
   content: "\e65e";
 }
@@ -1006,6 +1038,9 @@
 }
 .ss-eos:before {
   content: "\ea00";
+}
+.ss-sds:before {
+  content: "\ea2e";
 }
 .ss-por:before {
   content: "\e664";
