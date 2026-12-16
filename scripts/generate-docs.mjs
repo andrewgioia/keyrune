@@ -30,7 +30,10 @@ export function renderDocs(catalog, templates, release) {
         const cards = sets.map(set => renderTemplate(templates.icon, {
             code: set.code, name: set.name, display: set.display ?? set.name,
             glyph: resolvedGlyphs(set, catalog.sets).default, added: `v${set.added}`,
-            duo: String(set.preview?.duo ?? false), classes: set.preview?.duo ? ' ss-duo ss-common' : '',
+            duo: String(set.preview?.duo ?? false),
+            classes: set.preview?.duo
+                ? (set.preview.gridDuo === false ? ' ss-common' : ' ss-duo ss-common')
+                : '',
         })).join('\n');
         return [renderTemplate(templates.section, { name: group.name, cards }, ['cards'])];
     }).join('\n            ');

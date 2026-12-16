@@ -110,6 +110,9 @@
             "properties": {
               "duo": {
                 "type": "boolean"
+              },
+              "gridDuo": {
+                "type": "boolean"
               }
             }
           },

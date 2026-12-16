@@ -47,6 +47,8 @@ test('manifest edits control names, visibility, groups, and duo without consulti
     alpha.display = 'Short & sweet';
     alpha.group = 'unofficial';
     alpha.preview = { duo: true };
+    const commander = draft.sets.find(set => set.code === 'khc');
+    commander.preview = { duo: true, gridDuo: false };
     const beta = draft.sets.find(set => set.code === 'leb');
     beta.docs = { icon: false };
     const legacy = await legacySources({ includeDocs: false });
@@ -59,6 +61,8 @@ test('manifest edits control names, visibility, groups, and duo without consulti
     assert.equal(card.group, 'Unofficial Symbols');
     assert.equal(card['data-duo'], 'true');
     assert.ok(pages['docs/icons.html'].includes('ss ss-lea ss-duo ss-common'));
+    assert.equal(cards.find(card => card.id === 'khc')['data-duo'], 'true');
+    assert.ok(pages['docs/icons.html'].includes('class="ss ss-khc ss-common"'));
     assert.ok(!cards.some(card => card.id === 'leb'));
     assert.ok(htmlRows(pages['docs/cheatsheet.html']).some(row => row.label === 'ss-leb'));
     assert.ok(!pages['docs/icons.html'].includes('<example>'));

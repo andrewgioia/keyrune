@@ -30,6 +30,7 @@ line numbers and hashes refer to the source snapshot at import time.
 | `symbolOf` | Shares another entry's entire glyph inventory. Mutually exclusive with `glyphs`; does not inherit metadata, aliases, or rendering behavior. |
 | `aliases` | Additional public class suffixes from grouped LESS selectors or confirmed alias decisions. Does not promise identical border/duo behavior. |
 | `preview.duo` | Whether the icon preview enables `.ss-duo`. Defaults to false; it is not a declaration that a symbol has any particular layer. |
+| `preview.gridDuo` | Set to false to show the standalone glyph in the grid while keeping `preview.duo` enabled in the modal. |
 | `docs.icon` | Defaults to true. False hides its icon card while retaining its public classes in the cheatsheet. |
 | `notes` | Maintenance context. |
 
