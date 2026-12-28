@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 75 32" class="u" data-place="615 598.5">
+  <!-- L'Enterprise (outils/devoiles.py) -->
+  <style>
+    .u { --teinte: url(#u); --plein: #536c78 } .r { --teinte: url(#r); --plein: #887440 } .m { --teinte: url(#m); --plein: #b23624 }
+    .nc, .c .nu { display: none } .c .nc { display: inline }
+    .n { fill: #16130f } .b { fill: #fff } .t { fill: var(--teinte) } .p { fill: var(--plein) }
+    .tn, .tb { fill: none; stroke: #16130f; stroke-miterlimit: 8 } .tb { stroke: #fff }
+  </style>
+  <defs>
+    <linearGradient id="u" gradientUnits="userSpaceOnUse" x1="-6" y1="16" x2="76" y2="16"><stop offset="0.06" stop-color="#627b8b"/><stop offset="0.2" stop-color="#7b95a6"/><stop offset="0.32" stop-color="#96adbf"/><stop offset="0.46" stop-color="#afc8d8"/><stop offset="0.6" stop-color="#c4dfee"/><stop offset="0.9" stop-color="#afc8d8"/><stop offset="1" stop-color="#96adbf"/></linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="-6" y1="16" x2="76" y2="16"><stop offset="0.06" stop-color="#947c47"/><stop offset="0.2" stop-color="#a79158"/><stop offset="0.32" stop-color="#bba468"/><stop offset="0.46" stop-color="#ceb577"/><stop offset="0.6" stop-color="#dfc682"/><stop offset="0.9" stop-color="#ceb577"/><stop offset="1" stop-color="#bba468"/></linearGradient>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="-6" y1="16" x2="76" y2="16"><stop offset="0.06" stop-color="#bc4424"/><stop offset="0.2" stop-color="#c15826"/><stop offset="0.32" stop-color="#d36e27"/><stop offset="0.46" stop-color="#df8527"/><stop offset="0.6" stop-color="#ee9830"/><stop offset="0.9" stop-color="#df8527"/><stop offset="1" stop-color="#d36e27"/></linearGradient>
+    <path id="soucoupe" d="M45.43 4.31 C40.78 4.5 36.57 5.02 33.11 5.87 C30.21 6.58 28.18 7.4 26.63 8.51 C26.04 8.93 25.65 9.5 25.78 9.74 C25.94 10.03 26.5 10.48 27.24 10.94 C29.21 12.12 30.66 12.68 33.54 13.36 C36.24 13.97 39.08 14.38 41.83 14.58 C42.72 14.7 44.34 14.78 45.6 14.81 C45.23 14.38 44.99 14.06 44.99 13.73 C44.99 13.12 45.8 12.52 46.99 12.24 C47.73 12.08 49.22 12.07 49.92 12.23 C50.62 12.4 51.35 12.8 51.55 13.12 C51.87 13.65 51.67 14.31 50.88 14.81 C52.44 14.82 53.31 14.75 55.03 14.62 C57.41 14.44 60.8 13.96 62.76 13.54 C66.04 12.82 67.69 12.22 69.7 11.02 C70.77 10.37 71.15 10.05 71.15 9.81 C71.15 9.49 70.69 8.89 70.12 8.47 C66.7 5.92 57.66 4.2 48.11 4.27 Z"/>
+    <path id="dessus" d="M43.69 1.64 C37.71 1.95 33.74 2.51 30.08 3.56 C28.64 3.97 27.82 4.29 26.91 4.76 C26.14 5.15 25.76 5.42 24.88 6.19 L24.19 6.8 L25.26 8.95 C25.87 7.98 28.34 6.66 30.33 6 C39.75 2.86 56.72 2.83 66.23 5.92 C68.76 6.75 71 8.02 71.63 9.11 C71.8 8.95 72.37 7.98 72.41 7.49 C72.37 7.25 72.2 7.09 71.98 6.91 C70.54 5.58 68.76 4.62 66.33 3.86 C62.61 2.7 57.75 1.95 52.04 1.66 C50.59 1.59 44.91 1.57 43.69 1.64 Z"/>
+    <path id="coque" d="M19.04 6.66 C18.74 6.77 18.42 7.01 18.15 7.16 L7.75 13.48 C7.4 13.57 6.43 13.16 6.21 13.16 L4.28 14.57 C4.47 15.31 4.32 15.57 3.78 15.86 C3.35 16.08 3.27 16.4 3.26 17.02 L4.42 17.53 L15.31 12.84 C15.5 12.84 15.67 12.92 15.75 13 L24.17 24.66 C24.33 24.91 24.33 24.99 23.16 25.52 L22.25 25.91 L21.81 27.5 C23.1 27.77 23.73 28.07 24.89 28.96 L37.46 28.96 C38.83 28.96 39.72 28.55 41.25 27.14 C39.76 27.38 38.73 26.77 38.19 25.64 C38.01 25.25 37.98 25.09 37.98 24.38 C37.99 23.4 38.14 23.01 38.76 22.36 C39.24 21.87 39.81 21.59 40.65 21.58 C39.48 20.78 39.03 20.66 36.13 20.7 C36.56 20.21 36.81 19.89 37.02 19.46 L41.91 13.57 C42.48 12.68 42.88 11.54 42.07 11.06 C40.94 10.9 37.54 11.46 36 11.95 C35.51 12.11 35.35 12.35 35.11 12.92 L32.31 21.93 C32.19 22.24 32.11 22.34 31.96 22.39 L25.5 24.63 L16.41 12.47 L18.91 11.12 C19.91 10.67 20.83 10.22 20.96 10.09 C21.32 9.77 21.58 9.15 21.58 8.63 C21.57 7.53 20.66 6.59 19.59 6.61 Z"/>
+    <path id="nacelle" d="M31.79 15.48 L29.82 16.29 C29.52 16.44 29.36 16.4 28.1 15.97 L26.26 17.01 C26.32 17.59 26.03 17.86 25.22 18.12 C25.1 18.35 25.1 18.59 25.14 18.71 L26.23 19.16 L34.3 16.93 L36.24 13.65 L31.79 15.48 Z"/>
+    <path id="disque" d="M38.67 25.33 C38.45 24.75 38.47 23.82 38.71 23.33 C38.92 22.89 39.46 22.37 39.8 22.26 C40.79 21.94 41.67 22.34 42.14 23.31 C42.98 24.97 41.69 27.01 40.05 26.61 C39.47 26.47 38.9 25.94 38.67 25.33 Z"/>
+    <path id="dessous" d="M46.04 14.37 C46.45 13.97 46.85 13.85 47.37 13.76 C48.39 13.57 49.77 13.69 50.52 14.27 C49.39 15.51 47.95 15.74 46.83 15.13 Z M45.62 13.75 C45.72 13.25 46.53 12.84 47.7 12.68 C49.43 12.45 51.51 13.14 51.05 13.99 C50.37 13.37 49.48 13.13 48.35 13.14 C47.38 13.14 46.9 13.25 45.62 13.75 Z"/>
+  </defs>
+  <use href="#nacelle" class="tn nu" stroke-width="1.4" stroke-linejoin="round"/>
+  <use href="#nacelle" class="tb nc" stroke-width="2.2"/>
+  <use href="#nacelle" class="p nu"/>
+  <use href="#nacelle" class="n nc"/>
+  <use href="#soucoupe" class="tn nu" stroke-width="1.4" stroke-linejoin="round"/>
+  <use href="#dessus" class="tn nu" stroke-width="1.4" stroke-linejoin="round"/>
+  <use href="#soucoupe" class="tb nc" stroke-width="2.2"/>
+  <use href="#dessus" class="tb nc" stroke-width="2.2"/>
+  <use href="#soucoupe" class="t nu"/>
+  <use href="#soucoupe" class="n nc"/>
+  <use href="#dessus" class="t nu"/>
+  <use href="#dessus" class="n nc"/>
+  <use href="#coque" class="tn nu" stroke-width="1.4" stroke-linejoin="round"/>
+  <use href="#disque" class="tn nu" stroke-width="1.4" stroke-linejoin="round"/>
+  <use href="#dessous" class="tn nu" stroke-width="1.4" stroke-linejoin="round"/>
+  <use href="#coque" class="tb nc" stroke-width="2.2"/>
+  <use href="#disque" class="tb nc" stroke-width="2.2"/>
+  <use href="#dessous" class="tb nc" stroke-width="2.2"/>
+  <use href="#coque" class="t nu"/>
+  <use href="#coque" class="n nc"/>
+  <use href="#disque" class="t nu"/>
+  <use href="#disque" class="n nc"/>
+  <use href="#dessous" class="p nu"/>
+  <use href="#dessous" class="n nc"/>
+  <use href="#disque" class="tb nc" stroke-width="0.5"/>
+  <use href="#dessous" class="tb nc" stroke-width="0.5"/>
+</svg>

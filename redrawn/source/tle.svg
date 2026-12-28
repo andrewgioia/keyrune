@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 46 46" class="u" data-place="636 591">
+  <!-- Contours de départ : Keyrune ; pièces, traits, couleurs et place repris sur les cartes. -->
+  <style>
+    .c { --p0: #16130f; --p0-trait: #16130f; --p1: #fff; --p1-trait: #16130f; --p2: #fff; --p2-trait: #16130f; --p3: #fff; --p3-trait: #16130f; --p4: #fff; --p4-trait: #16130f; --p5: #fff; --p5-trait: #16130f; --p6: #fff; --p6-trait: #16130f; --p7: #fff; --p7-trait: #16130f; --p8: #fff; --p8-trait: #16130f; --p9: #fff; --p9-trait: #16130f }
+    .u { --t1: url(#u1); --t2: url(#u2); --t3: url(#u3); --t4: url(#u4); --t5: url(#u5); --t6: url(#u6); --t7: url(#u7); --t8: url(#u8); --p0: #16130f; --p0-trait: #16130f; --p1: url(#u); --p1-trait: #16130f; --p2: var(--t1); --p2-trait: #16130f; --p3: var(--t2); --p3-trait: #16130f; --p4: var(--t3); --p4-trait: #16130f; --p5: var(--t4); --p5-trait: #16130f; --p6: var(--t5); --p6-trait: #16130f; --p7: var(--t6); --p7-trait: #16130f; --p8: var(--t7); --p8-trait: #16130f; --p9: var(--t8); --p9-trait: #16130f }
+    .r { --t1: url(#r1); --t2: url(#r2); --t3: url(#r3); --t4: url(#r4); --t5: url(#r5); --t6: url(#r6); --t7: url(#r7); --t8: url(#r); --p0: #16130f; --p0-trait: #16130f; --p1: url(#r); --p1-trait: #16130f; --p2: var(--t1); --p2-trait: #16130f; --p3: var(--t2); --p3-trait: #16130f; --p4: var(--t3); --p4-trait: #16130f; --p5: var(--t4); --p5-trait: #16130f; --p6: var(--t5); --p6-trait: #16130f; --p7: var(--t6); --p7-trait: #16130f; --p8: var(--t7); --p8-trait: #16130f; --p9: var(--t8); --p9-trait: #16130f }
+    .m { --t1: url(#m1); --t2: url(#m2); --t3: url(#m3); --t4: url(#m4); --t5: url(#m5); --t6: url(#m6); --t7: url(#m7); --t8: url(#m8); --p0: #16130f; --p0-trait: #16130f; --p1: url(#m); --p1-trait: #16130f; --p2: var(--t1); --p2-trait: #16130f; --p3: var(--t2); --p3-trait: #16130f; --p4: var(--t3); --p4-trait: #16130f; --p5: var(--t4); --p5-trait: #16130f; --p6: var(--t5); --p6-trait: #16130f; --p7: var(--t6); --p7-trait: #16130f; --p8: var(--t7); --p8-trait: #16130f; --p9: var(--t8); --p9-trait: #16130f }
+    .p0 { fill: var(--p0) } .tp0 { stroke: var(--p0-trait) }
+    .p1 { fill: var(--p1) } .tp1 { stroke: var(--p1-trait) }
+    .p2 { fill: var(--p2) } .tp2 { stroke: var(--p2-trait) }
+    .p3 { fill: var(--p3) } .tp3 { stroke: var(--p3-trait) }
+    .p4 { fill: var(--p4) } .tp4 { stroke: var(--p4-trait) }
+    .p5 { fill: var(--p5) } .tp5 { stroke: var(--p5-trait) }
+    .p6 { fill: var(--p6) } .tp6 { stroke: var(--p6-trait) }
+    .p7 { fill: var(--p7) } .tp7 { stroke: var(--p7-trait) }
+    .p8 { fill: var(--p8) } .tp8 { stroke: var(--p8-trait) }
+    .p9 { fill: var(--p9) } .tp9 { stroke: var(--p9-trait) }
+    svg { --pousse: 0.4 } .c { --pousse: 0 } .c .p0, .u .p1, .r .p1, .m .p1, .u .p2, .r .p2, .m .p2, .u .p3, .r .p3, .m .p3, .u .p4, .r .p4, .m .p4, .u .p5, .r .p5, .m .p5, .u .p6, .r .p6, .m .p6, .u .p7, .r .p7, .m .p7, .u .p8, .r .p8, .m .p8, .u .p9, .r .p9, .m .p9 { stroke-width: var(--pousse); stroke-miterlimit: 5 } .p0 { stroke: var(--p0); stroke-width: 0 } .p1 { stroke: var(--p1); stroke-width: 0 } .p2 { stroke: var(--p2); stroke-width: 0 } .p3 { stroke: var(--p3); stroke-width: 0 } .p4 { stroke: var(--p4); stroke-width: 0 } .p5 { stroke: var(--p5); stroke-width: 0 } .p6 { stroke: var(--p6); stroke-width: 0 } .p7 { stroke: var(--p7); stroke-width: 0 } .p8 { stroke: var(--p8); stroke-width: 0 } .p9 { stroke: var(--p9); stroke-width: 0 }
+    .traits { fill: none; stroke-width: 0.1; stroke-linejoin: miter; stroke-miterlimit: 5 }
+    .joint { fill: #16130f } .c .joint { fill: #16130f }
+    .joint-nb { display: none } .c .joint-nb { display: inline; fill: #16130f }
+    .joint-b { fill: none } .c .joint-b { fill: #16130f }
+    path { fill-rule: evenodd }
+  </style>
+  <defs>
+    <linearGradient id="u" gradientUnits="userSpaceOnUse" x1="2.8" y1="2.8" x2="44.0" y2="44.0"><stop offset="0.056" stop-color="#8da5b7"/><stop offset="0.17" stop-color="#a5bdce"/><stop offset="0.28" stop-color="#b7d0e0"/><stop offset="0.39" stop-color="#aec7d7"/><stop offset="0.5" stop-color="#98afc1"/><stop offset="0.61" stop-color="#7e98a9"/><stop offset="0.72" stop-color="#607989"/><stop offset="0.83" stop-color="#465f6e"/><stop offset="0.94" stop-color="#3f5664"/></linearGradient>
+    <linearGradient id="u1" gradientUnits="userSpaceOnUse" x1="21.9" y1="23.1" x2="38.9" y2="28.6"><stop offset="0.1" stop-color="#b4cddd"/><stop offset="0.3" stop-color="#a4bccd"/><stop offset="0.5" stop-color="#8ca4b6"/><stop offset="0.7" stop-color="#6a8494"/><stop offset="0.9" stop-color="#4e6777"/></linearGradient>
+    <linearGradient id="u2" gradientUnits="userSpaceOnUse" x1="20.4" y1="22.5" x2="31.4" y2="38.4"><stop offset="0.056" stop-color="#94abbd"/><stop offset="0.17" stop-color="#a7bfd0"/><stop offset="0.28" stop-color="#afc8d8"/><stop offset="0.39" stop-color="#9eb5c7"/><stop offset="0.5" stop-color="#8ca4b6"/><stop offset="0.61" stop-color="#7891a2"/><stop offset="0.72" stop-color="#627b8b"/><stop offset="0.83" stop-color="#516a79"/><stop offset="0.94" stop-color="#4f6878"/></linearGradient>
+    <linearGradient id="u3" gradientUnits="userSpaceOnUse" x1="20.5" y1="24.6" x2="20.5" y2="40.0"><stop offset="0.1" stop-color="#b0c9d9"/><stop offset="0.3" stop-color="#9fb6c8"/><stop offset="0.5" stop-color="#97aec0"/><stop offset="0.7" stop-color="#8099ab"/><stop offset="0.9" stop-color="#668090"/></linearGradient>
+    <linearGradient id="u4" gradientUnits="userSpaceOnUse" x1="24.8" y1="16.5" x2="39.8" y2="24.4"><stop offset="0.1" stop-color="#b1cada"/><stop offset="0.3" stop-color="#9fb6c8"/><stop offset="0.5" stop-color="#95acbe"/><stop offset="0.7" stop-color="#738d9e"/><stop offset="0.9" stop-color="#5a7383"/></linearGradient>
+    <linearGradient id="u5" gradientUnits="userSpaceOnUse" x1="8.6" y1="25.5" x2="16.6" y2="39.7"><stop offset="0.056" stop-color="#99b0c2"/><stop offset="0.17" stop-color="#a9c2d2"/><stop offset="0.28" stop-color="#b7d1e0"/><stop offset="0.39" stop-color="#afc8d8"/><stop offset="0.5" stop-color="#9fb6c8"/><stop offset="0.61" stop-color="#8fa6b8"/><stop offset="0.72" stop-color="#7f99aa"/><stop offset="0.83" stop-color="#6e8798"/><stop offset="0.94" stop-color="#5c7585"/></linearGradient>
+    <linearGradient id="u6" gradientUnits="userSpaceOnUse" x1="25.2" y1="12.4" x2="39.9" y2="12.4"><stop offset="0.1" stop-color="#b5cfde"/><stop offset="0.3" stop-color="#a8c1d1"/><stop offset="0.5" stop-color="#9eb5c7"/><stop offset="0.7" stop-color="#859eb0"/><stop offset="0.9" stop-color="#738d9e"/></linearGradient>
+    <linearGradient id="u7" gradientUnits="userSpaceOnUse" x1="7.7" y1="24.4" x2="7.7" y2="38.5"><stop offset="0.1" stop-color="#c4dfee"/><stop offset="0.3" stop-color="#b4cddd"/><stop offset="0.5" stop-color="#a3bbcc"/><stop offset="0.7" stop-color="#91a8ba"/><stop offset="0.9" stop-color="#839cad"/></linearGradient>
+    <linearGradient id="u8" gradientUnits="userSpaceOnUse" x1="24.4" y1="7.7" x2="38.5" y2="7.7"><stop offset="0.1" stop-color="#c2ddec"/><stop offset="0.3" stop-color="#abc4d4"/><stop offset="0.5" stop-color="#96adbf"/><stop offset="0.7" stop-color="#859eaf"/><stop offset="0.9" stop-color="#7892a3"/></linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="2.8" y1="2.8" x2="44.0" y2="44.0"><stop offset="0.056" stop-color="#b59e63"/><stop offset="0.17" stop-color="#c6ae71"/><stop offset="0.28" stop-color="#d4bb7b"/><stop offset="0.39" stop-color="#cdb577"/><stop offset="0.5" stop-color="#bca569"/><stop offset="0.61" stop-color="#a9935a"/><stop offset="0.72" stop-color="#927b45"/><stop offset="0.83" stop-color="#7e6933"/><stop offset="0.94" stop-color="#73602d"/></linearGradient>
+    <linearGradient id="r1" gradientUnits="userSpaceOnUse" x1="21.9" y1="23.1" x2="38.9" y2="28.6"><stop offset="0.1" stop-color="#d2b979"/><stop offset="0.3" stop-color="#c5ad70"/><stop offset="0.5" stop-color="#b49d62"/><stop offset="0.7" stop-color="#9a834d"/><stop offset="0.9" stop-color="#856f39"/></linearGradient>
+    <linearGradient id="r2" gradientUnits="userSpaceOnUse" x1="20.4" y1="22.5" x2="31.4" y2="38.4"><stop offset="0.056" stop-color="#b9a367"/><stop offset="0.17" stop-color="#c8af72"/><stop offset="0.28" stop-color="#ceb577"/><stop offset="0.39" stop-color="#c1a96d"/><stop offset="0.5" stop-color="#b49d62"/><stop offset="0.61" stop-color="#a48e56"/><stop offset="0.72" stop-color="#947c47"/><stop offset="0.83" stop-color="#87713b"/><stop offset="0.94" stop-color="#85703a"/></linearGradient>
+    <linearGradient id="r3" gradientUnits="userSpaceOnUse" x1="20.5" y1="24.6" x2="20.5" y2="40.0"><stop offset="0.1" stop-color="#cfb678"/><stop offset="0.3" stop-color="#c2aa6d"/><stop offset="0.5" stop-color="#bca569"/><stop offset="0.7" stop-color="#ab945b"/><stop offset="0.9" stop-color="#97804a"/></linearGradient>
+    <linearGradient id="r4" gradientUnits="userSpaceOnUse" x1="24.8" y1="16.5" x2="39.8" y2="24.4"><stop offset="0.1" stop-color="#d0b778"/><stop offset="0.3" stop-color="#c2aa6d"/><stop offset="0.5" stop-color="#baa367"/><stop offset="0.7" stop-color="#a18b53"/><stop offset="0.9" stop-color="#8e7741"/></linearGradient>
+    <linearGradient id="r5" gradientUnits="userSpaceOnUse" x1="8.6" y1="25.5" x2="16.6" y2="39.7"><stop offset="0.056" stop-color="#bda66a"/><stop offset="0.17" stop-color="#cab174"/><stop offset="0.28" stop-color="#d4bb7b"/><stop offset="0.39" stop-color="#ceb577"/><stop offset="0.5" stop-color="#c2aa6d"/><stop offset="0.61" stop-color="#b69f64"/><stop offset="0.72" stop-color="#aa945b"/><stop offset="0.83" stop-color="#9d864f"/><stop offset="0.94" stop-color="#907843"/></linearGradient>
+    <linearGradient id="r6" gradientUnits="userSpaceOnUse" x1="25.2" y1="12.4" x2="39.9" y2="12.4"><stop offset="0.1" stop-color="#d3ba7a"/><stop offset="0.3" stop-color="#c9b173"/><stop offset="0.5" stop-color="#c1a96d"/><stop offset="0.7" stop-color="#af985e"/><stop offset="0.9" stop-color="#a18a53"/></linearGradient>
+    <linearGradient id="r7" gradientUnits="userSpaceOnUse" x1="7.7" y1="24.4" x2="7.7" y2="38.5"><stop offset="0.1" stop-color="#dfc682"/><stop offset="0.3" stop-color="#d2b97a"/><stop offset="0.5" stop-color="#c5ad70"/><stop offset="0.7" stop-color="#b7a065"/><stop offset="0.9" stop-color="#ad965d"/></linearGradient>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="2.8" y1="2.8" x2="44.0" y2="44.0"><stop offset="0.056" stop-color="#cd6727"/><stop offset="0.17" stop-color="#da7c27"/><stop offset="0.28" stop-color="#e48c2a"/><stop offset="0.39" stop-color="#df8427"/><stop offset="0.5" stop-color="#d46f27"/><stop offset="0.61" stop-color="#c35b26"/><stop offset="0.72" stop-color="#bb4323"/><stop offset="0.83" stop-color="#ae311b"/><stop offset="0.94" stop-color="#a62617"/></linearGradient>
+    <linearGradient id="m1" gradientUnits="userSpaceOnUse" x1="21.9" y1="23.1" x2="38.9" y2="28.6"><stop offset="0.1" stop-color="#e28929"/><stop offset="0.3" stop-color="#da7a27"/><stop offset="0.5" stop-color="#cc6627"/><stop offset="0.7" stop-color="#be4b25"/><stop offset="0.9" stop-color="#b2361e"/></linearGradient>
+    <linearGradient id="m2" gradientUnits="userSpaceOnUse" x1="20.4" y1="22.5" x2="31.4" y2="38.4"><stop offset="0.056" stop-color="#d26c27"/><stop offset="0.17" stop-color="#db7d27"/><stop offset="0.28" stop-color="#df8527"/><stop offset="0.39" stop-color="#d77527"/><stop offset="0.5" stop-color="#cc6627"/><stop offset="0.61" stop-color="#c05526"/><stop offset="0.72" stop-color="#bc4424"/><stop offset="0.83" stop-color="#b3381f"/><stop offset="0.94" stop-color="#b3371e"/></linearGradient>
+    <linearGradient id="m3" gradientUnits="userSpaceOnUse" x1="20.5" y1="24.6" x2="20.5" y2="40.0"><stop offset="0.1" stop-color="#e08627"/><stop offset="0.3" stop-color="#d77627"/><stop offset="0.5" stop-color="#d46f27"/><stop offset="0.7" stop-color="#c45c26"/><stop offset="0.9" stop-color="#bd4824"/></linearGradient>
+    <linearGradient id="m4" gradientUnits="userSpaceOnUse" x1="24.8" y1="16.5" x2="39.8" y2="24.4"><stop offset="0.1" stop-color="#e08728"/><stop offset="0.3" stop-color="#d77627"/><stop offset="0.5" stop-color="#d26d27"/><stop offset="0.7" stop-color="#bf5225"/><stop offset="0.9" stop-color="#b83e22"/></linearGradient>
+    <linearGradient id="m5" gradientUnits="userSpaceOnUse" x1="8.6" y1="25.5" x2="16.6" y2="39.7"><stop offset="0.056" stop-color="#d47127"/><stop offset="0.17" stop-color="#dc8027"/><stop offset="0.28" stop-color="#e58c2a"/><stop offset="0.39" stop-color="#df8527"/><stop offset="0.5" stop-color="#d77627"/><stop offset="0.61" stop-color="#ce6827"/><stop offset="0.72" stop-color="#c45b26"/><stop offset="0.83" stop-color="#be4e25"/><stop offset="0.94" stop-color="#b94022"/></linearGradient>
+    <linearGradient id="m6" gradientUnits="userSpaceOnUse" x1="25.2" y1="12.4" x2="39.9" y2="12.4"><stop offset="0.1" stop-color="#e38b2a"/><stop offset="0.3" stop-color="#dc7f27"/><stop offset="0.5" stop-color="#d77527"/><stop offset="0.7" stop-color="#c86026"/><stop offset="0.9" stop-color="#bf5225"/></linearGradient>
+    <linearGradient id="m7" gradientUnits="userSpaceOnUse" x1="7.7" y1="24.4" x2="7.7" y2="38.5"><stop offset="0.1" stop-color="#ee9830"/><stop offset="0.3" stop-color="#e38929"/><stop offset="0.5" stop-color="#d97a27"/><stop offset="0.7" stop-color="#d06a27"/><stop offset="0.9" stop-color="#c65e26"/></linearGradient>
+    <linearGradient id="m8" gradientUnits="userSpaceOnUse" x1="24.4" y1="7.7" x2="38.5" y2="7.7"><stop offset="0.1" stop-color="#ed962f"/><stop offset="0.3" stop-color="#dd8127"/><stop offset="0.5" stop-color="#d36e27"/><stop offset="0.7" stop-color="#c86026"/><stop offset="0.9" stop-color="#c05626"/></linearGradient>
+    <path id="f0" d="M11.884 10.810 L14.902 13.810 C15.142 14.010 15.396 14.200 15.656 14.380 C16.556 15.010 17.532 14.150 18.272 13.670 C23.912 9.460 29.754 5.390 35.394 1.180 C39.024 5.680 41.467 11.420 41.007 17.280 C40.637 23.110 37.725 28.450 33.955 32.790 C34.615 33.390 35.278 34.180 36.008 34.690 C36.108 34.760 36.240 34.810 36.400 34.840 C37.730 34.740 39.821 34.580 41.541 34.460 C42.551 34.350 43.569 34.240 44.579 34.160 C44.579 34.160 44.750 34.870 44.780 35.140 C44.990 36.160 44.940 37.560 44.790 38.520 C44.660 39.370 44.275 40.280 43.875 40.930 C43.795 41.200 43.130 42.020 43.130 42.020 L43.885 42.680 C44.185 42.980 44.185 43.470 43.885 43.760 C43.755 43.900 43.572 43.980 43.392 43.990 C43.142 43.990 42.949 43.910 42.798 43.760 L42.124 43.090 L41.792 43.300 C41.354 43.577 40.833 43.850 40.273 44.070 C39.683 44.340 39.052 44.560 38.402 44.690 C37.932 44.770 36.484 44.890 35.464 44.730 C35.134 44.680 34.387 44.470 34.297 44.450 C34.347 43.860 34.408 43.260 34.458 42.670 C34.588 40.730 34.821 37.680 34.941 36.050 C34.881 35.900 34.871 35.880 34.861 35.860 L32.829 33.830 C28.159 38.010 22.016 41.050 15.626 40.860 C10.356 40.870 5.270 38.520 1.200 35.290 C5.330 29.500 9.625 23.780 13.815 18.050 C14.245 17.350 14.989 16.450 14.459 15.620 C14.379 15.500 14.288 15.390 14.198 15.270 L10.868 11.960 L10.656 11.740 C10.367 11.439 10.366 10.960 10.666 10.660 C10.966 10.370 11.463 10.370 11.763 10.670 L11.884 10.810 Z M22.447 21.320 C22.887 20.800 23.365 20.130 23.755 19.320 L18.201 17.100 L22.447 21.320 Z M19.388 23.620 C20.158 23.250 20.830 22.810 21.350 22.400 L17.216 18.280 L19.388 23.620 Z M24.650 15.820 C24.690 15.120 24.649 14.380 24.509 13.590 L18.845 15.630 L24.650 15.820 Z M16.521 24.480 C17.291 24.370 18.024 24.170 18.684 23.920 L16.401 18.580 L16.521 24.480 Z M13.614 24.430 C14.354 24.560 15.077 24.590 15.747 24.560 L15.536 18.730 L13.614 24.430 Z M24.056 18.610 C24.296 18.000 24.479 17.320 24.579 16.590 L18.624 16.490 L24.056 18.610 Z M11.210 23.720 C11.770 23.960 12.320 24.140 12.860 24.270 L14.600 19.040 C13.700 20.250 12.390 22.120 11.210 23.720 Z M19.278 14.460 L24.348 12.830 C24.218 12.290 24.035 11.720 23.805 11.130 C21.285 12.990 19.318 14.430 19.278 14.460 Z"/>
+    <path id="f1" d="M38.030 25.100 L24.720 19.740 C24.280 20.660 23.740 21.420 23.240 22.000 L33.440 32.220 C34.870 30.650 36.660 28.170 38.030 25.100 Z"/>
+    <path id="f2" d="M22.020 23.060 C21.440 23.540 20.700 24.030 19.820 24.450 L25.280 37.990 C28.260 36.600 30.660 34.780 32.240 33.300 L22.020 23.060 Z"/>
+    <path id="f3" d="M24.460 38.522 L18.990 24.770 C18.260 25.050 17.450 25.290 16.570 25.400 L16.860 40.330 C19.640 40.210 22.200 39.492 24.460 38.522 Z"/>
+    <path id="f4" d="M40.370 16.720 L25.629 16.720 C25.519 17.560 25.300 18.340 25.030 19.030 L38.562 24.400 C39.512 22.090 40.240 19.490 40.370 16.720 Z"/>
+    <path id="f5" d="M15.980 40.110 L15.690 25.698 C14.940 25.738 14.140 25.700 13.310 25.550 L8.990 38.880 C11.410 39.770 13.760 40.120 15.980 40.110 Z"/>
+    <path id="f6" d="M39.110 8.880 L25.620 13.230 C25.790 14.110 25.840 14.930 25.800 15.700 L40.270 15.700 C40.290 13.500 39.950 11.210 39.110 8.880 Z"/>
+    <path id="f7" d="M8.140 38.820 L12.430 25.380 C11.820 25.220 11.200 25.010 10.560 24.720 C6.770 29.830 2.530 35.570 2.550 35.590 C4.440 37.010 6.310 38.070 8.140 38.820 Z"/>
+    <path id="f8" d="M24.690 10.540 C24.960 11.210 25.170 11.850 25.330 12.470 L38.700 8.160 C37.960 6.360 36.910 4.530 35.480 2.720 C35.430 2.650 29.310 7.130 24.690 10.540 Z"/>
+    <path id="f9" d="M39.730 38.640 L42.480 41.400 C42.980 40.750 43.480 40.010 43.760 38.950 L40.270 37.710 C40.110 38.070 39.930 38.370 39.730 38.640 Z"/>
+    <path id="f10" d="M38.220 40.530 L39.225 43.930 C40.205 43.670 40.800 43.280 41.450 42.790 L39.069 40.030 C38.789 40.220 38.580 40.390 38.220 40.530 Z"/>
+    <path id="f12" d="M40.750 37.220 L44.170 38.450 C44.290 37.700 44.300 36.800 44.170 35.720 C43.490 35.760 42.421 35.834 41.270 35.890 L40.860 35.910 C40.870 36.420 40.830 36.850 40.750 37.220 Z"/>
+    <path id="f13" d="M38.380 43.860 L37.240 40.520 C36.810 40.630 36.370 40.710 35.940 40.740 L35.920 41.010 C35.833 42.189 35.760 43.280 35.710 43.970 C36.490 44.100 37.440 44.040 38.380 43.860 Z"/>
+    <path id="f21" d="M36.840 39.630 L35.930 37.890 C35.870 38.720 35.800 38.740 35.730 39.760 C36.040 39.730 36.360 39.726 36.680 39.656 C36.740 39.646 36.780 39.640 36.840 39.630 Z"/>
+    <path id="f22" d="M37.440 36.049 L40.030 36.560 C40.090 36.230 40.130 36.370 40.120 35.950 C39.170 36.010 38.220 35.989 37.440 36.049 Z"/>
+    <path id="f23" d="M38.600 39.430 L37.200 38.030 L37.810 39.820 C38.100 39.710 38.370 39.580 38.600 39.430 Z"/>
+    <path id="f24" d="M39.800 37.540 L37.980 36.890 L39.380 38.290 C39.540 38.070 39.680 37.820 39.800 37.540 Z"/>
+  </defs>
+  <g class="traits">
+    <use href="#f0" class="tp0"/>
+  </g>
+  <use href="#f0" class="p0"/>
+  <g class="traits">
+    <use href="#f1" class="tp2"/>
+    <use href="#f2" class="tp3"/>
+    <use href="#f3" class="tp4"/>
+    <use href="#f4" class="tp5"/>
+    <use href="#f5" class="tp6"/>
+    <use href="#f6" class="tp7"/>
+    <use href="#f7" class="tp8"/>
+    <use href="#f8" class="tp9"/>
+    <use href="#f9" class="tp1"/>
+    <use href="#f10" class="tp1"/>
+    <use href="#f12" class="tp1"/>
+    <use href="#f13" class="tp1"/>
+    <use href="#f21" class="tp1"/>
+    <use href="#f22" class="tp1"/>
+    <use href="#f23" class="tp1"/>
+    <use href="#f24" class="tp1"/>
+  </g>
+  <use href="#f1" class="p2"/>
+  <use href="#f2" class="p3"/>
+  <use href="#f3" class="p4"/>
+  <use href="#f4" class="p5"/>
+  <use href="#f5" class="p6"/>
+  <use href="#f6" class="p7"/>
+  <use href="#f7" class="p8"/>
+  <use href="#f8" class="p9"/>
+  <use href="#f9" class="p1"/>
+  <use href="#f10" class="p1"/>
+  <use href="#f12" class="p1"/>
+  <use href="#f13" class="p1"/>
+  <use href="#f21" class="p1"/>
+  <use href="#f22" class="p1"/>
+  <use href="#f23" class="p1"/>
+  <use href="#f24" class="p1"/>
+</svg>

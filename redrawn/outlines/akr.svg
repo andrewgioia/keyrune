@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Tracé à la main sur les quatre cartes : des cornes devant une pyramide. Le creux des cornes suit les côtés de la pyramide à un trait d'écart, puis la corne s'en détache par la tangente. -->
+  <path d="M661 607 L675.7 625.5 L661 634.4 L646.3 625.5Z"/>
+  <path d="M661 629.8 L647.9 621.75 C645.7 620.4 645 618.8 645 617 C645 614.6 646.4 613.2 648.4 612 C652.8 609.4 655.9 604.4 657.9 599 C658.5 602.2 657.60 608.95 655.20 611.97 L650.81 617.50 L661 623 L671.19 617.50 L666.80 611.97 C664.40 608.95 663.50 602.20 664.10 599.00 C666.10 604.40 669.20 609.40 673.60 612.00 C675.60 613.20 677.00 614.60 677.00 617.00 C677.00 618.80 676.30 620.40 674.10 621.75 L661.00 629.80Z"/>
+</svg>

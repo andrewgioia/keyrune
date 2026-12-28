@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 47" class="u" data-place="632 592">
+  <!-- Contours de départ : Scryfall ; pièces, traits, couleurs et place repris sur les cartes. -->
+  <style>
+    .c { --p0: #16130f; --p0-trait: #fff }
+    .u { --p0: url(#u); --p0-trait: #16130f }
+    .r { --p0: url(#r); --p0-trait: #16130f }
+    .m { --p0: url(#m); --p0-trait: #16130f }
+    .p0 { fill: var(--p0) } .tp0 { stroke: var(--p0-trait) }
+    .traits { fill: none; stroke-width: 2; stroke-linejoin: miter; stroke-miterlimit: 5 }
+    .joint { fill: #16130f } .c .joint { fill: #fff }
+    .joint-nb { display: none } .c .joint-nb { display: inline; fill: #16130f }
+    .c .traits { stroke-width: 2.16 }
+    .joint-b { fill: none } .c .joint-b { fill: #16130f }
+    .dedans { fill: none; stroke-width: 0.98; stroke-linejoin: miter } .c .dedans { stroke-width: 0.52 }
+    path { clip-rule: evenodd }
+    path { fill-rule: evenodd }
+  </style>
+  <defs>
+    <linearGradient id="u" gradientUnits="userSpaceOnUse" x1="-3.6" y1="41.1" x2="53.6" y2="5.9"><stop offset="0.056" stop-color="#7791a2"/><stop offset="0.17" stop-color="#93abbd"/><stop offset="0.28" stop-color="#aec7d7"/><stop offset="0.39" stop-color="#c4dfee"/><stop offset="0.5" stop-color="#b2ccdc"/><stop offset="0.61" stop-color="#99b0c2"/><stop offset="0.72" stop-color="#7d97a8"/><stop offset="0.83" stop-color="#7690a1"/><stop offset="0.94" stop-color="#7690a1"/></linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="-3.6" y1="41.1" x2="53.6" y2="5.9"><stop offset="0.056" stop-color="#a48e56"/><stop offset="0.17" stop-color="#b9a266"/><stop offset="0.28" stop-color="#cdb476"/><stop offset="0.39" stop-color="#dfc682"/><stop offset="0.5" stop-color="#d1b879"/><stop offset="0.61" stop-color="#bda66a"/><stop offset="0.72" stop-color="#a89259"/><stop offset="0.83" stop-color="#a38d55"/><stop offset="0.94" stop-color="#a38d55"/></linearGradient>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="-3.6" y1="41.1" x2="53.6" y2="5.9"><stop offset="0.056" stop-color="#c05526"/><stop offset="0.17" stop-color="#d16c27"/><stop offset="0.28" stop-color="#de8427"/><stop offset="0.39" stop-color="#ee9830"/><stop offset="0.5" stop-color="#e18828"/><stop offset="0.61" stop-color="#d47127"/><stop offset="0.72" stop-color="#c25926"/><stop offset="0.83" stop-color="#c05426"/><stop offset="0.94" stop-color="#c05426"/></linearGradient>
+    <path id="f0" d="M25.060 9.207 C24.190 9.207 20.091 9.266 17.231 13.486 C15.171 16.486 15.121 20.062 17.041 24.032 L22.367 17.606 L20.864 29.230 C24.154 32.590 24.064 37.712 21.144 40.772 C18.214 44.272 13.575 45.140 12.095 43.670 C10.655 42.370 11.476 40.412 12.296 39.942 C11.866 41.842 12.789 42.371 14.339 42.011 C15.399 41.731 16.650 40.974 17.970 39.384 C18.690 38.484 19.520 37.426 19.720 35.726 C19.830 33.866 19.116 33.241 17.576 33.841 C14.186 35.691 9.461 37.211 3.441 38.481 L3.441 19.474 L7.995 31.703 L10.881 31.703 L13.081 28.635 C10.721 25.555 9.441 21.935 9.571 18.095 C9.641 15.425 10.535 11.377 14.905 7.147 C19.205 3.447 23.780 3.363 25.090 3.363 C26.400 3.363 30.975 3.447 35.275 7.147 C39.645 11.377 40.539 15.425 40.609 18.095 C40.739 21.935 39.459 25.555 37.099 28.635 L39.299 31.703 L42.185 31.703 L46.739 19.474 L46.739 38.481 C40.719 37.211 35.994 35.691 32.604 33.841 C31.064 33.241 30.350 33.866 30.460 35.726 C30.660 37.426 31.490 38.484 32.210 39.384 C33.530 40.974 34.781 41.731 35.841 42.011 C37.391 42.371 38.314 41.842 37.884 39.942 C38.704 40.412 39.525 42.370 38.085 43.670 C36.605 45.140 31.966 44.272 29.036 40.772 C26.116 37.712 26.026 32.590 29.316 29.230 L27.813 17.606 L33.139 24.032 C35.059 20.062 35.009 16.486 32.949 13.486 C30.089 9.266 25.990 9.207 25.060 9.207 Z"/>
+    <clipPath id="k0"><use href="#f0"/></clipPath>
+  </defs>
+  <g class="traits">
+    <use href="#f0" class="tp0"/>
+  </g>
+  <use href="#f0" class="p0"/>
+  <g clip-path="url(#k0)"><use href="#f0" class="dedans tp0"/></g>
+</svg>

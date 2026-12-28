@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 48" class="u" data-place="663 591">
+  <!-- Contours de départ : tracé à la main ; pièces, traits, couleurs et place repris sur les cartes. -->
+  <style>
+    .c { --p0: #16130f; --p0-trait: #fff }
+    .u { --p0: url(#u); --p0-trait: #16130f }
+    .r { --p0: url(#r); --p0-trait: #16130f }
+    .m { --p0: url(#m); --p0-trait: #16130f }
+    .p0 { fill: var(--p0) } .tp0 { stroke: var(--p0-trait) }
+    .traits { fill: none; stroke-width: 2.4; stroke-linejoin: round; stroke-miterlimit: 5 }
+    .joint { fill: #16130f } .c .joint { fill: #fff }
+    .joint-nb { display: none } .c .joint-nb { display: inline; fill: #16130f }
+    .c .traits { stroke-width: 2.8 }
+    .joint-b { fill: none } .c .joint-b { fill: #16130f }
+    path { fill-rule: evenodd }
+  </style>
+  <defs>
+    <linearGradient id="u" gradientUnits="userSpaceOnUse" x1="-0.0" y1="24.0" x2="29.0" y2="24.0"><stop offset="0.17" stop-color="#627b8b"/><stop offset="0.5" stop-color="#c4dfee"/><stop offset="0.83" stop-color="#627b8b"/></linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="-0.0" y1="24.0" x2="29.0" y2="24.0"><stop offset="0.17" stop-color="#947c47"/><stop offset="0.5" stop-color="#dfc682"/><stop offset="0.83" stop-color="#947c47"/></linearGradient>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="-0.0" y1="24.0" x2="29.0" y2="24.0"><stop offset="0.17" stop-color="#bc4424"/><stop offset="0.5" stop-color="#ee9830"/><stop offset="0.83" stop-color="#bc4424"/></linearGradient>
+    <path id="f0" d="M14.5 44.3 C13.43 27.53 3.5 23.75 3.5 23.75 L3.56 22.81 L4.41 10.31 C4.41 10.31 4.82 18.94 6.07 21.44 C6.61 21.19 7.16 20.97 7.71 20.77 C9.06 16.65 9.54 4.41 9.54 4.41 C9.54 4.41 9.85 15.56 11.04 19.89 C11.7 19.78 12.36 19.7 13.03 19.65 C13.91 15.84 14.33 7.33 14.5 2.8 C14.67 7.33 15.09 15.84 15.97 19.65 C16.64 19.7 17.3 19.78 17.96 19.89 C19.15 15.56 19.46 4.41 19.46 4.41 C19.46 4.41 19.94 16.65 21.29 20.77 C21.84 20.97 22.39 21.19 22.93 21.44 C24.18 18.94 24.59 10.31 24.59 10.31 L25.44 22.81 L25.5 23.75 C25.5 23.75 15.57 27.53 14.5 44.3 Z"/>
+  </defs>
+  <g class="traits">
+    <use href="#f0" class="tp0"/>
+  </g>
+  <use href="#f0" class="p0"/>
+</svg>

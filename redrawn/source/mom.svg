@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 62 47" class="u" data-place="628 591">
+  <!-- Contours de départ : Keyrune ; pièces, traits, couleurs et place repris sur les cartes. -->
+  <style>
+    .c { --p0: #16130f; --p0-trait: #fff; --p1: #16130f; --p1-trait: #fff; --p2: #16130f; --p2-trait: #fff; --p3: #16130f; --p3-trait: #fff; --p4: #16130f; --p4-trait: #fff }
+    .u { --t5: url(#u5); --t9: url(#u9); --t13: url(#u13); --t14: url(#u14); --p0: url(#u); --p0-trait: #16130f; --p1: var(--t5); --p1-trait: #16130f; --p2: var(--t9); --p2-trait: #16130f; --p3: var(--t13); --p3-trait: #16130f; --p4: var(--t14); --p4-trait: #16130f }
+    .r { --t5: url(#r5); --t9: url(#r9); --t13: url(#r13); --t14: url(#r14); --p0: url(#r); --p0-trait: #16130f; --p1: var(--t5); --p1-trait: #16130f; --p2: var(--t9); --p2-trait: #16130f; --p3: var(--t13); --p3-trait: #16130f; --p4: var(--t14); --p4-trait: #16130f }
+    .m { --t5: url(#m5); --t9: url(#m9); --t13: url(#m13); --t14: url(#m14); --p0: url(#m); --p0-trait: #16130f; --p1: var(--t5); --p1-trait: #16130f; --p2: var(--t9); --p2-trait: #16130f; --p3: var(--t13); --p3-trait: #16130f; --p4: var(--t14); --p4-trait: #16130f }
+    .p0 { fill: var(--p0) } .tp0 { stroke: var(--p0-trait) }
+    .p1 { fill: var(--p1) } .tp1 { stroke: var(--p1-trait) }
+    .p2 { fill: var(--p2) } .tp2 { stroke: var(--p2-trait) }
+    .p3 { fill: var(--p3) } .tp3 { stroke: var(--p3-trait) }
+    .p4 { fill: var(--p4) } .tp4 { stroke: var(--p4-trait) }
+    .traits { fill: none; stroke-width: 2.3; stroke-linejoin: miter; stroke-miterlimit: 5 }
+    .joint { fill: #16130f } .c .joint { fill: #fff }
+    .joint-nb { display: none } .c .joint-nb { display: inline; fill: #16130f }
+    .c .traits { stroke-width: 2.6 }
+    .joint-b { fill: none } .c .joint-b { fill: #16130f }
+    .dedans { fill: none; stroke-width: 0.2; stroke-linejoin: miter } .c .dedans { stroke-width: 0.36 }
+    path { clip-rule: evenodd }
+    path { fill-rule: evenodd }
+  </style>
+  <defs>
+    <radialGradient id="u" gradientUnits="userSpaceOnUse" cx="30.8" cy="23.7" r="34.0"><stop offset="0.05" stop-color="#b3ccdc"/><stop offset="0.15" stop-color="#b0c9d9"/><stop offset="0.25" stop-color="#b6d0e0"/><stop offset="0.35" stop-color="#acc5d5"/><stop offset="0.45" stop-color="#a8c0d1"/><stop offset="0.55" stop-color="#9bb3c4"/><stop offset="0.65" stop-color="#a8c0d1"/><stop offset="0.75" stop-color="#adc6d6"/><stop offset="0.85" stop-color="#a9c2d2"/><stop offset="0.95" stop-color="#c4dfee"/></radialGradient>
+    <linearGradient id="u5" gradientUnits="userSpaceOnUse" x1="5.8" y1="10.0" x2="15.9" y2="10.0"><stop offset="0.25" stop-color="#536c78"/><stop offset="0.75" stop-color="#536c78"/></linearGradient>
+    <linearGradient id="u9" gradientUnits="userSpaceOnUse" x1="27.9" y1="23.6" x2="32.9" y2="23.6"><stop offset="0.25" stop-color="#536c78"/><stop offset="0.75" stop-color="#536c78"/></linearGradient>
+    <linearGradient id="u13" gradientUnits="userSpaceOnUse" x1="25.1" y1="20.7" x2="27.2" y2="20.7"><stop offset="0.25" stop-color="#536c78"/><stop offset="0.75" stop-color="#536c78"/></linearGradient>
+    <linearGradient id="u14" gradientUnits="userSpaceOnUse" x1="29.3" y1="23.6" x2="31.4" y2="23.6"><stop offset="0.25" stop-color="#536c78"/><stop offset="0.75" stop-color="#536c78"/></linearGradient>
+    <radialGradient id="r" gradientUnits="userSpaceOnUse" cx="30.8" cy="23.7" r="34.0"><stop offset="0.05" stop-color="#d1b879"/><stop offset="0.15" stop-color="#cfb678"/><stop offset="0.25" stop-color="#d4bb7b"/><stop offset="0.35" stop-color="#ccb375"/><stop offset="0.45" stop-color="#c9b073"/><stop offset="0.55" stop-color="#bfa86b"/><stop offset="0.65" stop-color="#c9b073"/><stop offset="0.75" stop-color="#ccb476"/><stop offset="0.85" stop-color="#cab174"/><stop offset="0.95" stop-color="#dfc682"/></radialGradient>
+    <linearGradient id="r5" gradientUnits="userSpaceOnUse" x1="5.8" y1="10.0" x2="15.9" y2="10.0"><stop offset="0.25" stop-color="#887440"/><stop offset="0.75" stop-color="#887440"/></linearGradient>
+    <linearGradient id="r9" gradientUnits="userSpaceOnUse" x1="27.9" y1="23.6" x2="32.9" y2="23.6"><stop offset="0.25" stop-color="#887440"/><stop offset="0.75" stop-color="#887440"/></linearGradient>
+    <linearGradient id="r13" gradientUnits="userSpaceOnUse" x1="25.1" y1="20.7" x2="27.2" y2="20.7"><stop offset="0.25" stop-color="#887440"/><stop offset="0.75" stop-color="#887440"/></linearGradient>
+    <linearGradient id="r14" gradientUnits="userSpaceOnUse" x1="29.3" y1="23.6" x2="31.4" y2="23.6"><stop offset="0.25" stop-color="#887440"/><stop offset="0.75" stop-color="#887440"/></linearGradient>
+    <radialGradient id="m" gradientUnits="userSpaceOnUse" cx="30.8" cy="23.7" r="34.0"><stop offset="0.05" stop-color="#e28829"/><stop offset="0.15" stop-color="#e08627"/><stop offset="0.25" stop-color="#e48c2a"/><stop offset="0.35" stop-color="#de8227"/><stop offset="0.45" stop-color="#dc7e27"/><stop offset="0.55" stop-color="#d67327"/><stop offset="0.65" stop-color="#dc7e27"/><stop offset="0.75" stop-color="#de8327"/><stop offset="0.85" stop-color="#dc8027"/><stop offset="0.95" stop-color="#ee9830"/></radialGradient>
+    <linearGradient id="m5" gradientUnits="userSpaceOnUse" x1="5.8" y1="10.0" x2="15.9" y2="10.0"><stop offset="0.25" stop-color="#b23624"/><stop offset="0.75" stop-color="#b23624"/></linearGradient>
+    <linearGradient id="m9" gradientUnits="userSpaceOnUse" x1="27.9" y1="23.6" x2="32.9" y2="23.6"><stop offset="0.25" stop-color="#b23624"/><stop offset="0.75" stop-color="#b23624"/></linearGradient>
+    <linearGradient id="m13" gradientUnits="userSpaceOnUse" x1="25.1" y1="20.7" x2="27.2" y2="20.7"><stop offset="0.25" stop-color="#b23624"/><stop offset="0.75" stop-color="#b23624"/></linearGradient>
+    <linearGradient id="m14" gradientUnits="userSpaceOnUse" x1="29.3" y1="23.6" x2="31.4" y2="23.6"><stop offset="0.25" stop-color="#b23624"/><stop offset="0.75" stop-color="#b23624"/></linearGradient>
+    <path id="f0" d="M26.490 16.100 C25.500 16.520 24.490 16.930 23.490 17.330 C23.830 17.830 24.160 18.320 24.500 18.820 C24.660 18.730 24.710 18.700 24.840 18.630 C25.300 18.400 25.610 18.280 26.130 18.270 C27.470 18.270 28.550 19.360 28.550 20.700 C28.550 22.040 27.470 23.120 26.130 23.120 C24.780 23.120 23.700 22.040 23.700 20.700 C23.710 20.370 23.750 20.040 23.900 19.750 C22.750 19.450 23.330 19.600 22.160 19.300 C22.070 20.390 22.030 21.480 22.030 22.570 C24.990 24.520 27.700 26.950 31.120 28.080 C36.600 31.780 41.970 35.640 47.410 39.400 C48.570 40.160 49.630 41.210 51.040 41.480 C53.550 42.070 56.060 42.660 58.560 43.310 C57.140 41.110 55.640 38.970 54.210 36.770 C53.580 35.740 52.500 35.150 51.530 34.470 C46.660 31.080 41.800 27.670 36.930 24.270 C35.970 23.600 34.930 22.990 34.150 22.100 C32.100 19.520 29.050 18.090 26.490 16.100 Z"/>
+    <path id="f1" d="M37.020 37.110 C38.670 38.220 40.280 39.380 41.930 40.500 C37.440 43.400 31.870 44.680 26.590 43.630 C26.620 41.820 26.610 40.010 26.460 38.200 C29.970 39.110 33.770 38.710 37.020 37.110 Z"/>
+    <path id="f2" d="M26.795 3.654 C26.105 3.794 25.450 3.936 24.750 4.086 C22.850 6.936 21.165 9.728 19.305 12.608 C18.635 12.418 18.009 12.238 17.339 12.038 C16.819 13.328 16.110 14.442 15.000 15.302 C15.360 15.912 16.040 16.401 16.150 17.101 C14.110 19.801 12.125 22.323 10.075 25.013 C10.185 25.733 10.270 26.426 10.380 27.146 C12.940 23.726 15.408 20.520 17.998 17.130 C19.508 17.460 20.931 17.764 22.431 18.064 C21.641 16.734 20.833 15.501 20.013 14.181 C22.373 10.641 24.425 7.174 26.795 3.654 Z"/>
+    <path id="f3" d="M40.140 5.660 C39.590 7.340 38.850 8.960 38.140 10.590 C40.260 11.950 42.070 13.750 43.400 15.900 C44.030 15.800 44.700 15.840 45.310 15.610 C46.190 14.750 46.900 13.740 47.700 12.810 C45.770 9.880 43.190 7.420 40.140 5.660 Z"/>
+    <path id="f4" d="M49.709 16.750 C48.929 17.680 48.115 18.652 47.325 19.572 C46.535 19.632 45.701 19.685 44.921 19.735 C45.351 21.515 45.449 23.446 45.319 25.256 C46.919 26.396 48.629 27.580 50.229 28.730 C51.179 24.840 50.879 20.550 49.709 16.750 Z"/>
+    <path id="f5" d="M7.530 5.940 C7.000 6.760 6.450 7.560 5.850 8.330 C8.660 10.220 11.450 12.140 14.210 14.100 C14.930 13.420 15.510 12.610 15.920 11.710 C13.080 9.850 10.290 7.920 7.530 5.940 Z"/>
+    <path id="f6" d="M31.837 3.267 C30.687 5.027 29.477 6.922 28.277 8.642 C30.287 8.422 32.482 8.523 34.432 9.083 C35.072 7.433 35.713 5.636 36.453 4.026 C34.973 3.646 33.357 3.367 31.837 3.267 Z"/>
+    <path id="f7" d="M20.720 35.230 C20.090 36.180 19.450 37.120 18.770 38.030 C18.480 37.840 17.920 37.470 17.640 37.280 C17.470 37.910 17.300 38.540 17.130 39.180 C18.760 40.510 20.590 41.570 22.490 42.480 C22.450 40.480 22.450 38.470 22.420 36.460 C21.850 36.060 21.290 35.650 20.720 35.230 Z"/>
+    <path id="f8" d="M15.611 26.863 C14.301 28.543 12.936 30.402 11.636 32.102 C12.286 33.292 13.012 34.567 13.752 35.707 C14.022 34.347 14.347 32.877 14.717 31.547 C15.597 32.017 16.550 32.532 17.490 32.882 C17.610 32.742 17.884 32.437 18.004 32.297 C16.994 30.647 16.071 28.753 15.611 26.863 Z"/>
+    <path id="f9" d="M30.380 21.970 C31.264 21.970 31.980 22.686 31.980 23.570 C31.980 24.454 31.264 25.170 30.380 25.170 C29.496 25.170 28.780 24.454 28.780 23.570 C28.780 22.686 29.496 21.970 30.380 21.970 Z"/>
+    <path id="f10" d="M22.640 12.760 C22.340 13.230 22.030 13.710 21.730 14.180 C22.150 14.850 22.580 15.520 23.000 16.190 C25.130 15.270 27.330 14.520 29.430 13.550 C27.170 13.250 24.910 12.990 22.640 12.760 Z"/>
+    <path id="f11" d="M18.570 18.730 C18.190 19.190 17.810 19.650 17.440 20.110 C18.550 22.080 19.430 24.180 20.590 26.140 C20.700 23.830 20.750 21.530 20.800 19.220 C20.060 19.060 19.310 18.900 18.570 18.730 Z"/>
+    <path id="f12" d="M6.240 3.530 C5.250 3.900 4.270 4.280 3.290 4.650 C3.240 5.730 3.220 6.800 3.230 7.880 C3.580 7.880 4.270 7.870 4.610 7.870 C5.330 6.870 6.040 5.860 6.760 4.860 C6.580 4.420 6.410 3.970 6.240 3.530 Z"/>
+    <path id="f13" d="M26.130 19.350 C26.876 19.350 27.480 19.954 27.480 20.700 C27.480 21.446 26.876 22.050 26.130 22.050 C25.384 22.050 24.780 21.446 24.780 20.700 C24.780 19.954 25.384 19.350 26.130 19.350 Z"/>
+    <path id="f14" d="M30.380 22.220 C31.126 22.220 31.730 22.824 31.730 23.570 C31.730 24.316 31.126 24.920 30.380 24.920 C29.634 24.920 29.030 24.316 29.030 23.570 C29.030 22.824 29.634 22.220 30.380 22.220 Z"/>
+    <clipPath id="k0"><use href="#f0"/></clipPath>
+    <clipPath id="k1"><use href="#f1"/></clipPath>
+    <clipPath id="k2"><use href="#f2"/></clipPath>
+    <clipPath id="k3"><use href="#f3"/></clipPath>
+    <clipPath id="k4"><use href="#f4"/></clipPath>
+    <clipPath id="k5"><use href="#f5"/></clipPath>
+    <clipPath id="k6"><use href="#f6"/></clipPath>
+    <clipPath id="k7"><use href="#f7"/></clipPath>
+    <clipPath id="k8"><use href="#f8"/></clipPath>
+    <clipPath id="k9"><use href="#f9"/></clipPath>
+    <clipPath id="k10"><use href="#f10"/></clipPath>
+    <clipPath id="k11"><use href="#f11"/></clipPath>
+    <clipPath id="k12"><use href="#f12"/></clipPath>
+    <clipPath id="k13"><use href="#f13"/></clipPath>
+    <clipPath id="k14"><use href="#f14"/></clipPath>
+    <clipPath id="b0"><path d="M-9 -9 H71 V56 H-9 Z M23.18 16.76 L21.31 17.78 L20.29 15.90 L22.16 14.89 Z M21.48 19.20 L21.78 17.13 L19.72 16.83 L19.41 18.90 Z"/></clipPath>
+    <clipPath id="b10"><path d="M-9 -9 H71 V56 H-9 Z M23.18 16.76 L21.59 17.62 L22.46 19.21 L24.04 18.35 Z"/></clipPath>
+    <clipPath id="b11"><path d="M-9 -9 H71 V56 H-9 Z M21.48 19.20 L21.74 17.43 L23.51 17.69 L23.25 19.46 Z"/></clipPath>
+  </defs>
+  <g class="traits">
+    <use href="#f0" class="tp0" clip-path="url(#b0)"/>
+    <use href="#f1" class="tp0"/>
+    <use href="#f2" class="tp0"/>
+    <use href="#f3" class="tp0"/>
+    <use href="#f4" class="tp0"/>
+    <use href="#f5" class="tp1"/>
+    <use href="#f6" class="tp0"/>
+    <use href="#f7" class="tp0"/>
+    <use href="#f8" class="tp0"/>
+    <use href="#f10" class="tp0" clip-path="url(#b10)"/>
+    <use href="#f11" class="tp0" clip-path="url(#b11)"/>
+    <use href="#f12" class="tp0"/>
+    <use href="#f13" class="tp3"/>
+  </g>
+  <use href="#f0" class="p0"/>
+  <use href="#f1" class="p0"/>
+  <use href="#f2" class="p0"/>
+  <use href="#f3" class="p0"/>
+  <use href="#f4" class="p0"/>
+  <use href="#f5" class="p1"/>
+  <use href="#f6" class="p0"/>
+  <use href="#f7" class="p0"/>
+  <use href="#f8" class="p0"/>
+  <use href="#f10" class="p0"/>
+  <use href="#f11" class="p0"/>
+  <use href="#f12" class="p0"/>
+  <use href="#f13" class="p3"/>
+  <g clip-path="url(#k0)"><use href="#f0" class="dedans tp0"/></g>
+  <g clip-path="url(#k1)"><use href="#f1" class="dedans tp0"/></g>
+  <g clip-path="url(#k2)"><use href="#f2" class="dedans tp0"/></g>
+  <g clip-path="url(#k3)"><use href="#f3" class="dedans tp0"/></g>
+  <g clip-path="url(#k4)"><use href="#f4" class="dedans tp0"/></g>
+  <g clip-path="url(#k5)"><use href="#f5" class="dedans tp1"/></g>
+  <g clip-path="url(#k6)"><use href="#f6" class="dedans tp0"/></g>
+  <g clip-path="url(#k7)"><use href="#f7" class="dedans tp0"/></g>
+  <g clip-path="url(#k8)"><use href="#f8" class="dedans tp0"/></g>
+  <g clip-path="url(#k10)"><use href="#f10" class="dedans tp0"/></g>
+  <g clip-path="url(#k11)"><use href="#f11" class="dedans tp0"/></g>
+  <g clip-path="url(#k12)"><use href="#f12" class="dedans tp0"/></g>
+  <g clip-path="url(#k13)"><use href="#f13" class="dedans tp3"/></g>
+  <g class="traits">
+    <use href="#f9" class="tp2"/>
+  </g>
+  <use href="#f9" class="p2"/>
+  <g clip-path="url(#k9)"><use href="#f9" class="dedans tp2"/></g>
+  <g class="traits">
+    <use href="#f14" class="tp4"/>
+  </g>
+  <use href="#f14" class="p4"/>
+  <g clip-path="url(#k14)"><use href="#f14" class="dedans tp4"/></g>
+</svg>

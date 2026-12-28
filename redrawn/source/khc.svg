@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 47" class="u" data-place="650 591">
+  <!-- Contours de départ : tracé à la main ; pièces, traits, couleurs et place repris sur les cartes. -->
+  <style>
+    .c { --p0: #fff; --p0-trait: #16130f; --p1: #16130f; --p1-trait: #fff; --p2: #16130f; --p2-trait: none; --p3: #16130f; --p3-trait: #fff }
+    .u { --p0: #fff; --p0-trait: #16130f; --p1: #fff; --p1-trait: #16130f; --p2: #fff; --p2-trait: none; --p3: url(#u); --p3-trait: #16130f }
+    .r { --p0: #fff; --p0-trait: #16130f; --p1: #fff; --p1-trait: #16130f; --p2: #fff; --p2-trait: none; --p3: url(#r); --p3-trait: #16130f }
+    .m { --p0: #fff; --p0-trait: #16130f; --p1: #fff; --p1-trait: #16130f; --p2: #fff; --p2-trait: none; --p3: url(#m); --p3-trait: #16130f }
+    .p0 { fill: var(--p0) } .tp0 { stroke: var(--p0-trait) }
+    .p1 { fill: var(--p1) } .tp1 { stroke: var(--p1-trait) }
+    .p2 { fill: var(--p2) } .tp2 { stroke: var(--p2-trait) }
+    .p3 { fill: var(--p3) } .tp3 { stroke: var(--p3-trait) }
+    svg { --pousse: 0 } .c { --pousse: 0.2 } .c .p1, .c .p2, .c .p3, .u .p3, .r .p3, .m .p3 { stroke-width: var(--pousse); stroke-miterlimit: 5 } .p0 { stroke: var(--p0); stroke-width: 0 } .p1 { stroke: var(--p1); stroke-width: 0 } .p2 { stroke: var(--p2); stroke-width: 0 } .p3 { stroke: var(--p3); stroke-width: 0 }
+    .traits { fill: none; stroke-width: 2.7; stroke-linejoin: miter; stroke-miterlimit: 5 }
+    .joint { fill: #16130f } .c .joint { fill: #fff }
+    .joint-nb { display: none } .c .joint-nb { display: inline; fill: #16130f }
+    .c .traits { stroke-width: 0.7 }
+    .joint-b { fill: none } .c .joint-b { fill: #16130f }
+    .dedans { fill: none; stroke-width: 0.4; stroke-linejoin: miter } .c .dedans { stroke-width: 0 }
+    path { clip-rule: evenodd }
+    .de2 { stroke-width: 0 } .c .de2 { stroke-width: 0 }
+    .fond-b, .fond-B { fill: #fff } .u .fond-n, .r .fond-n, .m .fond-n, .u .fond-N, .r .fond-N, .m .fond-N, .fond-k { fill: #16130f } .c .fond-n, .c .fond-N { fill: #fff }
+    .fond-c { fill: #16130f } .c .fond-c { display: none }
+    .fond-w { display: none } .c .fond-w { display: inline; fill: #fff }
+    .fond-B, .fond-N { stroke-width: 2.7; stroke-linejoin: round } .u .fond-B, .r .fond-B, .m .fond-B, .u .fond-N, .r .fond-N, .m .fond-N { stroke: #16130f } .c .fond-B, .c .fond-N { stroke: #fff }
+    path { fill-rule: evenodd }
+  </style>
+  <defs>
+    <linearGradient id="u" gradientUnits="userSpaceOnUse" x1="4.2" y1="23.2" x2="36.8" y2="23.2"><stop offset="0.056" stop-color="#6c8696"/><stop offset="0.17" stop-color="#6b8495"/><stop offset="0.28" stop-color="#748e9f"/><stop offset="0.39" stop-color="#a0b7c9"/><stop offset="0.5" stop-color="#c4dfee"/><stop offset="0.61" stop-color="#a0b7c9"/><stop offset="0.72" stop-color="#748e9f"/><stop offset="0.83" stop-color="#6b8495"/><stop offset="0.94" stop-color="#6c8696"/></linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="4.2" y1="23.2" x2="36.8" y2="23.2"><stop offset="0.056" stop-color="#836e38"/><stop offset="0.17" stop-color="#846e38"/><stop offset="0.28" stop-color="#8e7742"/><stop offset="0.39" stop-color="#b8a166"/><stop offset="0.5" stop-color="#dfc682"/><stop offset="0.61" stop-color="#b8a166"/><stop offset="0.72" stop-color="#8e7742"/><stop offset="0.83" stop-color="#846e38"/><stop offset="0.94" stop-color="#836e38"/></linearGradient>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="4.2" y1="23.2" x2="36.8" y2="23.2"><stop offset="0.056" stop-color="#c86126"/><stop offset="0.17" stop-color="#c45c26"/><stop offset="0.28" stop-color="#c65e26"/><stop offset="0.39" stop-color="#db7d27"/><stop offset="0.5" stop-color="#ee9830"/><stop offset="0.61" stop-color="#db7d27"/><stop offset="0.72" stop-color="#c65e26"/><stop offset="0.83" stop-color="#c45c26"/><stop offset="0.94" stop-color="#c86126"/></linearGradient>
+    <path id="f0" d="M20.5 21.44 L11.06 21.44 L9.15 26.98 C8.75 28.08 7.96 29 6.94 29.59 C6.23 30.01 5.42 30.24 4.59 30.28 C5.31 31.65 6.15 32.94 7.1 34.15 C8.44 35.85 10.02 37.34 11.71 38.67 C14.35 40.74 17.32 42.36 20.5 43.44 C23.68 42.36 26.65 40.74 29.29 38.67 C30.98 37.34 32.56 35.85 33.9 34.15 C34.85 32.94 35.69 31.65 36.41 30.28 C35.58 30.24 34.77 30.01 34.06 29.59 C33.04 29 32.25 28.08 31.85 26.98 L29.94 21.44 L20.5 21.44 Z"/>
+    <path id="f1" d="M20.5 3.04 C18.61 3.04 16.74 3.28 14.9 3.66 C13.15 4.03 11.46 4.63 9.77 5.22 C7.87 5.89 6 6.66 4.17 7.51 L4.17 12.81 C5.17 12.58 6.21 12.66 7.16 13.05 C8.51 13.6 9.48 14.76 9.97 16.12 L11.99 21.4 L20.5 21.4 L29.01 21.4 L31.03 16.12 C31.52 14.76 32.49 13.6 33.84 13.05 C34.79 12.66 35.83 12.58 36.83 12.81 L36.83 7.51 C35 6.66 33.13 5.89 31.23 5.22 C29.54 4.63 27.85 4.03 26.1 3.66 C24.26 3.28 22.39 3.04 20.5 3.04 Z"/>
+    <path id="f2" d="M20.5 28.95 C19.85 26.64 17.27 23.15 12.42 23.15 C12.94 25.77 14.62 27.98 16.95 29.13 C16.1 31.51 14.82 34.11 13.07 34.79 L13.07 32.67 C11.82 31.72 10.79 30.68 9.85 29.57 C9.17 28.76 8.52 27.94 7.96 27.05 C7.29 25.97 6.73 24.85 6.28 23.66 L3.7 21.39 L6.23 19.14 C6.65 17.95 7.2 16.82 7.89 15.78 C8.52 14.82 9.31 14 10.07 13.15 C11.02 12.07 12.02 11.06 13.07 10.08 L13.07 8.05 C14.82 8.73 16.1 11.33 16.95 13.71 C14.62 14.86 12.94 17.07 12.42 19.69 C17.27 19.69 19.85 16.2 20.5 13.89 C21.15 16.2 23.73 19.69 28.58 19.69 C28.06 17.07 26.38 14.86 24.05 13.71 C24.9 11.33 26.18 8.73 27.93 8.05 L27.93 10.08 C28.98 11.06 29.98 12.07 30.93 13.15 C31.69 14 32.48 14.82 33.11 15.78 C33.8 16.82 34.35 17.95 34.77 19.14 L37.3 21.39 L34.72 23.66 C34.27 24.85 33.71 25.97 33.04 27.05 C32.48 27.94 31.83 28.76 31.15 29.57 C30.21 30.68 29.18 31.72 27.93 32.67 L27.93 34.79 C26.18 34.11 24.9 31.51 24.05 29.13 C26.38 27.98 28.06 25.77 28.58 23.15 C23.73 23.15 21.15 26.64 20.5 28.95 Z"/>
+    <path id="f3" d="M37.29 21.39 L34.76 19.14 C34.42 17.92 33.86 16.78 33.1 15.78 C32.68 15.23 32.21 14.72 31.69 14.28 L28.66 21.58 L31.57 28.89 C32.1 28.32 32.59 27.7 33.03 27.05 C33.73 25.99 34.3 24.86 34.71 23.66 L37.29 21.39 Z"/>
+    <path id="f4" d="M3.71 21.39 L6.24 19.14 C6.58 17.92 7.14 16.78 7.9 15.78 C8.32 15.23 8.79 14.72 9.31 14.28 L12.34 21.58 L9.43 28.89 C8.9 28.32 8.41 27.7 7.97 27.05 C7.27 25.99 6.7 24.86 6.29 23.66 L3.71 21.39 Z"/>
+    <path id="f5" d="M28.09 32.67 C29.18 31.72 30.21 30.68 31.15 29.57 C31.83 28.76 32.48 27.94 33.04 27.05 C33.71 25.97 34.27 24.85 34.72 23.66 L37.3 21.39 L34.77 19.14 C34.35 17.95 33.8 16.82 33.11 15.78 C32.48 14.82 31.69 14 30.93 13.15 C29.98 12.07 28.98 11.06 27.93 10.08 L30.55 13.33 L32.45 15.91 L34.1 19.31 L36.3 21.39 L34.05 23.49 L32.4 26.91 L30.7 29.42 Z"/>
+    <path id="f6" d="M12.91 32.67 C11.82 31.72 10.79 30.68 9.85 29.57 C9.17 28.76 8.52 27.94 7.96 27.05 C7.29 25.97 6.73 24.85 6.28 23.66 L3.7 21.39 L6.23 19.14 C6.65 17.95 7.2 16.82 7.89 15.78 C8.52 14.82 9.31 14 10.07 13.15 C11.02 12.07 12.02 11.06 13.07 10.08 L10.45 13.33 L8.55 15.91 L6.9 19.31 L4.7 21.39 L6.95 23.49 L8.6 26.91 L10.3 29.42 Z"/>
+    <clipPath id="k0"><use href="#f0"/></clipPath>
+    <clipPath id="k1"><use href="#f1"/></clipPath>
+    <clipPath id="k2"><use href="#f2"/></clipPath>
+    <clipPath id="k3"><use href="#f3"/></clipPath>
+    <clipPath id="k4"><use href="#f4"/></clipPath>
+    <clipPath id="k5"><use href="#f5"/></clipPath>
+    <clipPath id="k6"><use href="#f6"/></clipPath>
+  </defs>
+  <use href="#f3" class="traits tp1" style="stroke-width:3.4"/>
+  <use href="#f3" class="p1"/>
+  <g clip-path="url(#k3)"><use href="#f3" class="dedans tp1"/></g>
+  <use href="#f4" class="traits tp1" style="stroke-width:3.4"/>
+  <use href="#f4" class="p1"/>
+  <g clip-path="url(#k4)"><use href="#f4" class="dedans tp1"/></g>
+  <use href="#f0" class="traits tp3" style="stroke-width:3.4"/>
+  <use href="#f0" class="p3"/>
+  <g clip-path="url(#k0)"><use href="#f0" class="dedans tp3"/></g>
+  <use href="#f1" class="traits tp3" style="stroke-width:3.4"/>
+  <use href="#f1" class="p3"/>
+  <g clip-path="url(#k1)"><use href="#f1" class="dedans tp3"/></g>
+  <use href="#f2" class="traits tp0"/>
+  <use href="#f2" class="p0"/>
+  <g clip-path="url(#k2)"><use href="#f2" class="dedans tp0 de2"/></g>
+  <use href="#f6" class="traits tp2"/>
+  <use href="#f6" class="p2"/>
+  <g clip-path="url(#k6)"><use href="#f6" class="dedans tp2"/></g>
+  <use href="#f5" class="traits tp2"/>
+  <use href="#f5" class="p2"/>
+  <g clip-path="url(#k5)"><use href="#f5" class="dedans tp2"/></g>
+  <path class="fond-w" d="M13.07 8.05 L13.54 8.31 L14.00 8.67 L14.44 9.12 L14.86 9.65 L15.25 10.24 L15.62 10.88 L15.96 11.57 L16.27 12.27 L16.56 12.99 L16.83 13.71 L16.15 14.09 L15.52 14.52 L14.93 15.01 L14.39 15.56 L13.91 16.15 L13.48 16.79 L13.11 17.46 L12.81 18.17 L12.57 18.92 L12.42 19.69 L12.42 19.69 L12.81 18.92 L13.16 18.17 L13.56 17.46 L14.00 16.79 L14.49 16.15 L15.03 15.56 L15.60 15.01 L16.22 14.52 L16.87 14.09 L17.55 13.71 L17.28 12.99 L16.97 12.27 L16.63 11.57 L16.25 10.88 L15.83 10.24 L15.38 9.65 L14.89 9.12 L14.36 8.67 L13.78 8.31 L13.07 8.05 Z"/>
+  <path class="fond-w" d="M27.93 8.05 L27.46 8.31 L27.00 8.67 L26.56 9.12 L26.14 9.65 L25.75 10.24 L25.38 10.88 L25.04 11.57 L24.73 12.27 L24.44 12.99 L24.17 13.71 L24.85 14.09 L25.48 14.52 L26.07 15.01 L26.61 15.56 L27.09 16.15 L27.52 16.79 L27.89 17.46 L28.19 18.17 L28.43 18.92 L28.58 19.69 L28.58 19.69 L28.19 18.92 L27.84 18.17 L27.44 17.46 L27.00 16.79 L26.51 16.15 L25.97 15.56 L25.40 15.01 L24.78 14.52 L24.13 14.09 L23.45 13.71 L23.72 12.99 L24.03 12.27 L24.37 11.57 L24.75 10.88 L25.17 10.24 L25.62 9.65 L26.11 9.12 L26.64 8.67 L27.22 8.31 L27.93 8.05 Z"/>
+  <path class="fond-w" d="M13.07 34.79 L13.54 34.53 L14.00 34.17 L14.44 33.72 L14.86 33.19 L15.25 32.60 L15.62 31.96 L15.96 31.27 L16.27 30.57 L16.56 29.85 L16.83 29.13 L16.15 28.75 L15.52 28.32 L14.93 27.83 L14.39 27.28 L13.91 26.69 L13.48 26.05 L13.11 25.38 L12.81 24.67 L12.57 23.92 L12.42 23.15 L12.42 23.15 L12.81 23.92 L13.16 24.67 L13.56 25.38 L14.00 26.05 L14.49 26.69 L15.03 27.28 L15.60 27.83 L16.22 28.32 L16.87 28.75 L17.55 29.13 L17.28 29.85 L16.97 30.57 L16.63 31.27 L16.25 31.96 L15.83 32.60 L15.38 33.19 L14.89 33.72 L14.36 34.17 L13.78 34.53 L13.07 34.79 Z"/>
+  <path class="fond-w" d="M27.93 34.79 L27.46 34.53 L27.00 34.17 L26.56 33.72 L26.14 33.19 L25.75 32.60 L25.38 31.96 L25.04 31.27 L24.73 30.57 L24.44 29.85 L24.17 29.13 L24.85 28.75 L25.48 28.32 L26.07 27.83 L26.61 27.28 L27.09 26.69 L27.52 26.05 L27.89 25.38 L28.19 24.67 L28.43 23.92 L28.58 23.15 L28.58 23.15 L28.19 23.92 L27.84 24.67 L27.44 25.38 L27.00 26.05 L26.51 26.69 L25.97 27.28 L25.40 27.83 L24.78 28.32 L24.13 28.75 L23.45 29.13 L23.72 29.85 L24.03 30.57 L24.37 31.27 L24.75 31.96 L25.17 32.60 L25.62 33.19 L26.11 33.72 L26.64 34.17 L27.22 34.53 L27.93 34.79 Z"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 43" class="u" data-place="589 593">
+  <!-- Contours de départ : tracé à la main ; pièces, traits, couleurs et place repris sur les cartes. -->
+  <style>
+    .c { --p0: #16130f; --p0-trait: #fff }
+    .u { --p0: url(#u); --p0-trait: #16130f }
+    .r { --p0: url(#r); --p0-trait: #16130f }
+    .m { --p0: url(#m); --p0-trait: #16130f }
+    .p0 { fill: var(--p0) } .tp0 { stroke: var(--p0-trait) }
+    .traits { fill: none; stroke-width: 2.2; stroke-linejoin: round; stroke-miterlimit: 5 }
+    .joint { fill: #16130f } .c .joint { fill: #fff }
+    .joint-nb { display: none } .c .joint-nb { display: inline; fill: #16130f }
+    .c .traits { stroke-width: 2.7 }
+    .joint-b { fill: none } .c .joint-b { fill: #16130f }
+    .dedans { fill: none; stroke-width: 0.4; stroke-linejoin: miter } .c .dedans { stroke-width: 0.3 }
+    path { clip-rule: evenodd }
+    path { fill-rule: evenodd }
+  </style>
+  <defs>
+    <linearGradient id="u" gradientUnits="userSpaceOnUse" x1="48.0" y1="-0.0" x2="48.0" y2="43.0"><stop offset="0.17" stop-color="#627b8b"/><stop offset="0.5" stop-color="#c4dfee"/><stop offset="0.83" stop-color="#627b8b"/></linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="48.0" y1="-0.0" x2="48.0" y2="43.0"><stop offset="0.17" stop-color="#947c47"/><stop offset="0.5" stop-color="#dfc682"/><stop offset="0.83" stop-color="#947c47"/></linearGradient>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="48.0" y1="-0.0" x2="48.0" y2="43.0"><stop offset="0.17" stop-color="#bc4424"/><stop offset="0.5" stop-color="#ee9830"/><stop offset="0.83" stop-color="#bc4424"/></linearGradient>
+    <path id="f0" d="M18.264 4.612 L19.394 4.354 L24.220 15.423 L30.050 3.649 L31.166 4.036 L27.981 14.173 C35.141 9.943 44.210 7.500 52.390 7.500 C70.800 7.500 85.120 17.060 94.320 35.660 L93.300 36.060 C84.090 18.570 70.800 10.120 53.410 10.020 C46.250 10.020 37.132 12.458 30.992 16.278 L45.021 15.160 L45.130 16.162 L27.715 20.876 L39.400 28.771 L38.680 29.678 L26.149 23.266 L30.400 36.718 L29.380 37.034 L22.974 23.734 L15.469 40.582 L14.438 40.059 L20.528 22.541 L4.483 26.775 L4.170 25.756 L19.432 19.006 L9.431 11.032 L10.053 10.234 L20.807 15.940 Z"/>
+    <clipPath id="k0"><use href="#f0"/></clipPath>
+  </defs>
+  <g class="traits">
+    <use href="#f0" class="tp0"/>
+  </g>
+  <use href="#f0" class="p0"/>
+  <g clip-path="url(#k0)"><use href="#f0" class="dedans tp0"/></g>
+</svg>

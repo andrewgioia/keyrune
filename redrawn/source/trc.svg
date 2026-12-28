@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 47" class="u" data-place="650 590">
+  <!-- Contours de départ : tracé à la main ; pièces, traits, couleurs et place repris sur les cartes. -->
+  <style>
+    .c { --p0: #fff; --p0-trait: #16130f; --p1: #16130f; --p1-trait: #fff }
+    .u { --p0: #fff; --p0-trait: #16130f; --p1: url(#u); --p1-trait: #16130f }
+    .r { --p0: #fff; --p0-trait: #16130f; --p1: url(#r); --p1-trait: #16130f }
+    .m { --p0: #fff; --p0-trait: #16130f; --p1: url(#m); --p1-trait: #16130f }
+    .p0 { fill: var(--p0) } .tp0 { stroke: var(--p0-trait) }
+    .p1 { fill: var(--p1) } .tp1 { stroke: var(--p1-trait) }
+    .traits { fill: none; stroke-width: 2.8; stroke-linejoin: miter; stroke-miterlimit: 9 }
+    .joint { fill: #16130f } .c .joint { fill: #fff }
+    .joint-nb { display: none } .c .joint-nb { display: inline; fill: #16130f }
+    .c .traits { stroke-width: 2.8 }
+    .joint-b { fill: none } .c .joint-b { fill: #16130f }
+    .fond-b, .fond-B { fill: #fff } .u .fond-n, .r .fond-n, .m .fond-n, .u .fond-N, .r .fond-N, .m .fond-N, .fond-k { fill: #16130f } .c .fond-n, .c .fond-N { fill: #fff }
+    .fond-c { fill: #16130f } .c .fond-c { display: none }
+    .fond-B, .fond-N { stroke-width: 2.8; stroke-linejoin: round } .u .fond-B, .r .fond-B, .m .fond-B, .u .fond-N, .r .fond-N, .m .fond-N { stroke: #16130f } .c .fond-B, .c .fond-N { stroke: #fff }
+    path { fill-rule: evenodd }
+  </style>
+  <defs>
+    <linearGradient id="u" gradientUnits="userSpaceOnUse" x1="3.8" y1="24.4" x2="34.5" y2="24.4"><stop offset="0.056" stop-color="#627b8b"/><stop offset="0.17" stop-color="#7a94a5"/><stop offset="0.28" stop-color="#94abbd"/><stop offset="0.39" stop-color="#adc6d6"/><stop offset="0.5" stop-color="#c4dfee"/><stop offset="0.61" stop-color="#b5cfde"/><stop offset="0.72" stop-color="#a5bdce"/><stop offset="0.83" stop-color="#8da5b7"/><stop offset="0.94" stop-color="#708a9b"/></linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="3.8" y1="24.4" x2="34.5" y2="24.4"><stop offset="0.056" stop-color="#947c47"/><stop offset="0.17" stop-color="#a69057"/><stop offset="0.28" stop-color="#baa367"/><stop offset="0.39" stop-color="#cdb476"/><stop offset="0.5" stop-color="#dfc682"/><stop offset="0.61" stop-color="#d3ba7a"/><stop offset="0.72" stop-color="#c6ae71"/><stop offset="0.83" stop-color="#b49e63"/><stop offset="0.94" stop-color="#9f8851"/></linearGradient>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="3.8" y1="24.4" x2="34.5" y2="24.4"><stop offset="0.056" stop-color="#bc4424"/><stop offset="0.17" stop-color="#c15726"/><stop offset="0.28" stop-color="#d26c27"/><stop offset="0.39" stop-color="#de8327"/><stop offset="0.5" stop-color="#ee9830"/><stop offset="0.61" stop-color="#e38a2a"/><stop offset="0.72" stop-color="#da7c27"/><stop offset="0.83" stop-color="#cd6727"/><stop offset="0.94" stop-color="#bf5025"/></linearGradient>
+    <path id="f0" d="M19.13 7.7 L34.48 12.8 C33.18 18.7 30.88 25.7 26.88 32.2 C24.48 36.2 21.63 38.6 19.13 41.2 C16.63 38.6 13.78 36.2 11.38 32.2 C7.38 25.7 5.08 18.7 3.78 12.8 Z"/>
+    <path id="f1" d="M17.26 7.44 C17.95 6.32 18.67 5.21 19.51 4.19 C22.9 9.71 25.66 15.63 27.62 21.82 C28.34 24.29 29 26.78 29.53 29.3 C30.13 32.17 30.57 35.07 30.88 37.99 C29.51 34.84 27.82 31.84 25.96 28.95 C25.49 28.24 24.95 27.51 24.15 27.15 C23.49 26.83 22.71 26.93 22.05 27.18 C20.92 27.62 19.93 28.33 18.98 29.06 C14.83 32.32 11.51 36.47 8.38 40.69 C8.72 37.09 9.04 33.48 9.66 29.91 C10.29 26.2 11.14 22.52 12.27 18.92 C13.53 14.94 15.11 11.03 17.26 7.44 Z"/>
+  </defs>
+  <path class="fond-x" d="M19.13 1.23 L19.13 45.64 Z"/>
+  <use href="#f0" class="traits tp1"/>
+  <use href="#f0" class="p1"/>
+  <use href="#f1" class="traits tp0" style="stroke-width:2.4"/>
+  <use href="#f1" class="p0"/>
+</svg>

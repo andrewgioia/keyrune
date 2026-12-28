@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 51 52" class="u" data-place="633.6 588">
+  <style>
+    .c { --trait: #fff; --teinte: #181410; --bord: none; --filet: #181410 }
+    .u { --trait: #16130f; --teinte: url(#u); --bord: #16130f; --filet: none }
+    .r { --trait: #16130f; --teinte: url(#r); --bord: #16130f; --filet: none }
+    .m { --trait: #16130f; --teinte: url(#m); --bord: #16130f; --filet: none }
+    .corps { fill: var(--teinte) }
+    .griffe { fill: #fff; stroke: var(--bord); stroke-width: .95; stroke-miterlimit: 12 }
+    .filet { fill: none; stroke: var(--filet); stroke-width: 3.5 }
+    .contour { fill: none; stroke: var(--trait); stroke-width: 1.8 }
+  </style>
+  <defs>
+    <!-- L'écu, symétrique autour de x = 25.5 : encolure ronde, épaules en pointe, taille creusée, pointe en bas. -->
+    <path id="ecu" d="M18.3 7.2 C18.5 10.2 21 11.6 25.5 11.6 C30 11.6 32.5 10.2 32.7 7.2
+    C37 9.4 41 12.2 45 15.3 L44.2 18 C40.6 19 39.7 20.4 39.8 23.2 C39.9 25.4 41.2 26.4 42.6 27.6
+    C39.4 36.8 34.4 44 25.5 48.5 C16.6 44 11.6 36.8 8.4 27.6
+    C9.8 26.4 11.1 25.4 11.2 23.2 C11.3 20.4 10.4 19 6.8 18 L6 15.3 C10 12.2 14 9.4 18.3 7.2 Z"/>
+    <clipPath id="dedans"><use href="#ecu"/></clipPath>
+    <linearGradient id="u" x2="1" y2=".25"><stop stop-color="#5d7a89"/><stop offset=".5" stop-color="#b8d2e4"/><stop offset=".68" stop-color="#a9c3d4"/><stop offset="1" stop-color="#5d7a89"/></linearGradient>
+    <linearGradient id="r" x2="1" y2=".25"><stop stop-color="#8f7a3e"/><stop offset=".5" stop-color="#d3b972"/><stop offset=".68" stop-color="#c6ab64"/><stop offset="1" stop-color="#8f7a3e"/></linearGradient>
+    <linearGradient id="m" x2="1" y2=".25"><stop stop-color="#bd4417"/><stop offset=".5" stop-color="#ee9630"/><stop offset=".68" stop-color="#e58a2b"/><stop offset="1" stop-color="#c05a2a"/></linearGradient>
+  </defs>
+  <use href="#ecu" class="corps"/>
+  <!-- Les griffures passent SOUS le contour : le haut de la première est le bord du col, le bout de la troisième est la courbe
+       de la hanche. Sur la commune, un filet noir les sépare du liseré blanc. -->
+  <g clip-path="url(#dedans)">
+    <path class="griffe" d="M24.9 10 L31.8 9 C27 18.8 21.8 23.6 15.4 26.6 C19.6 22.2 22.8 17 24.9 10 Z"/>
+    <path class="griffe" d="M32.6 15.8 L37.8 13.4 L37.8 18.4 C32.2 27.8 24.4 33.4 15.4 36.2 C22.8 30.8 28.6 24 32.6 15.8 Z"/>
+    <path class="griffe" d="M40.2 21.6 L46 25 C38.8 32.8 34.6 35.8 28.8 38.2 C33.4 33.8 37.2 28.8 40.2 21.6 Z"/>
+    <use href="#ecu" class="filet"/>
+  </g>
+  <use href="#ecu" class="contour"/>
+</svg>

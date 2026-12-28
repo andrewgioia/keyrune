@@ -1,0 +1,269 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 47 46" class="u" data-place="644 591">
+  <!-- Contours de départ : tracé à la main ; pièces, traits, couleurs et place repris sur les cartes. -->
+  <style>
+    .c { --p0: #fff; --p0-trait: #16130f; --p1: #16130f; --p1-trait: #fff; --p2: #16130f; --p2-trait: none; --p3: #fff; --p3-trait: #16130f; --p4: #fff; --p4-trait: none }
+    .u { --p0: #fff; --p0-trait: #16130f; --p1: #16130f; --p1-trait: #16130f; --p2: #16130f; --p2-trait: none; --p3: url(#u); --p3-trait: #16130f; --p4: url(#u); --p4-trait: #16130f }
+    .r { --p0: #fff; --p0-trait: #16130f; --p1: #16130f; --p1-trait: #16130f; --p2: #16130f; --p2-trait: none; --p3: url(#r); --p3-trait: #16130f; --p4: url(#r); --p4-trait: #16130f }
+    .m { --p0: #fff; --p0-trait: #16130f; --p1: #16130f; --p1-trait: #16130f; --p2: #16130f; --p2-trait: none; --p3: url(#m); --p3-trait: #16130f; --p4: url(#m); --p4-trait: #16130f }
+    .p0 { fill: var(--p0) } .tp0 { stroke: var(--p0-trait) }
+    .p1 { fill: var(--p1) } .tp1 { stroke: var(--p1-trait) }
+    .p2 { fill: var(--p2) } .tp2 { stroke: var(--p2-trait) }
+    .p3 { fill: var(--p3) } .tp3 { stroke: var(--p3-trait) }
+    .p4 { fill: var(--p4) } .tp4 { stroke: var(--p4-trait) }
+    .traits { fill: none; stroke-width: 1; stroke-linejoin: miter; stroke-miterlimit: 5 }
+    .joint { fill: #16130f } .c .joint { fill: #fff }
+    .joint-nb { display: none } .c .joint-nb { display: inline; fill: #16130f }
+    .c .traits { stroke-width: 1.4 }
+    .joint-b { fill: none } .c .joint-b { fill: #16130f }
+    .dedans { fill: none; stroke-width: 0.02; stroke-linejoin: miter } .c .dedans { stroke-width: 0.02 }
+    path { clip-rule: evenodd }
+    .de0 { stroke-width: 0.02 } .c .de0 { stroke-width: 1.8 }
+    .de1 { stroke-width: 0.02 } .c .de1 { stroke-width: 1.6 }
+    .de4 { stroke-width: 0.5 } .c .de4 { stroke-width: 0.6 }
+    .de5 { stroke-width: 0.5 } .c .de5 { stroke-width: 0.6 }
+    path { fill-rule: evenodd }
+  </style>
+  <defs>
+    <radialGradient id="u" gradientUnits="userSpaceOnUse" cx="23.4" cy="23.1" r="18.4"><stop offset="0.05" stop-color="#b3ccdc"/><stop offset="0.15" stop-color="#b3ccdc"/><stop offset="0.25" stop-color="#c4dfee"/><stop offset="0.35" stop-color="#bdd7e6"/><stop offset="0.45" stop-color="#bed9e8"/><stop offset="0.55" stop-color="#afc8d8"/><stop offset="0.65" stop-color="#a6becf"/><stop offset="0.75" stop-color="#96adbf"/><stop offset="0.85" stop-color="#7b95a6"/><stop offset="0.95" stop-color="#7690a1"/></radialGradient>
+    <radialGradient id="r" gradientUnits="userSpaceOnUse" cx="23.4" cy="23.1" r="18.4"><stop offset="0.05" stop-color="#d1b879"/><stop offset="0.15" stop-color="#d1b879"/><stop offset="0.25" stop-color="#dfc682"/><stop offset="0.35" stop-color="#d9c07e"/><stop offset="0.45" stop-color="#dac17f"/><stop offset="0.55" stop-color="#ceb577"/><stop offset="0.65" stop-color="#c7af72"/><stop offset="0.75" stop-color="#bba468"/><stop offset="0.85" stop-color="#a79158"/><stop offset="0.95" stop-color="#a38d55"/></radialGradient>
+    <radialGradient id="m" gradientUnits="userSpaceOnUse" cx="23.4" cy="23.1" r="18.4"><stop offset="0.05" stop-color="#e28829"/><stop offset="0.15" stop-color="#e28829"/><stop offset="0.25" stop-color="#ee9830"/><stop offset="0.35" stop-color="#e9912d"/><stop offset="0.45" stop-color="#ea932d"/><stop offset="0.55" stop-color="#df8527"/><stop offset="0.65" stop-color="#db7d27"/><stop offset="0.75" stop-color="#d36e27"/><stop offset="0.85" stop-color="#c15826"/><stop offset="0.95" stop-color="#c05426"/></radialGradient>
+    <path id="f0" d="M2.5 23.1 C2.5 11.56 11.86 2.2 23.4 2.2 C34.94 2.2 44.3 11.56 44.3 23.1 C44.3 34.64 34.94 44 23.4 44 C11.86 44 2.5 34.64 2.5 23.1 Z"/>
+    <path id="f1" d="M5 23.1 C5 12.94 13.24 4.7 23.4 4.7 C33.56 4.7 41.8 12.94 41.8 23.1 C41.8 33.26 33.56 41.5 23.4 41.5 C13.24 41.5 5 33.26 5 23.1 Z"/>
+    <path id="f2" d="M38.35 14.35 C39.55 15.7 40.15 18.3 40.05 21.2 C39.95 23.6 39.34 25.9 38.1 27.3 C36.8 28.8 34.9 29.45 32.9 29.4 C30.6 29.3 28.7 28.1 27.2 26.8 C26.5 26.2 25.8 25.4 25.3 24.6 C26.6 22.7 28.7 20.5 31 19.2 C33.2 17.9 36.6 16.4 38.35 14.35 Z"/>
+    <path id="f3" d="M8.45 14.35 C7.25 15.7 6.65 18.3 6.75 21.2 C6.85 23.6 7.46 25.9 8.7 27.3 C10 28.8 11.9 29.45 13.9 29.4 C16.2 29.3 18.1 28.1 19.6 26.8 C20.3 26.2 21 25.4 21.5 24.6 C20.2 22.7 18.1 20.5 15.8 19.2 C13.6 17.9 10.2 16.4 8.45 14.35 Z"/>
+    <path id="f4" d="M37.45 19.35 C37.6 21 37.7 23.2 36.2 25 C35 26.4 32.6 27.1 30.6 26.35 C29.7 26 28.7 25.2 28.2 24.6 C29.2 23.1 30.7 22 32.2 21.2 C33.9 20.3 35.8 19.7 37.45 19.35 Z"/>
+    <path id="f5" d="M9.35 19.35 C9.2 21 9.1 23.2 10.6 25 C11.8 26.4 14.2 27.1 16.2 26.35 C17.1 26 18.1 25.2 18.6 24.6 C17.6 23.1 16.1 22 14.6 21.2 C12.9 20.3 11 19.7 9.35 19.35 Z"/>
+    <path id="f6" d="M23.55 24.7 C23.55 17.93 23.7 10.96 23.7 4.2 L23.1 4.2 C23.1 10.96 23.25 17.93 23.25 24.7 Z"/>
+    <path id="f7" d="M23.53 24.63 C20.27 18.78 17.04 12.69 13.78 6.84 L13.26 7.14 C16.52 12.98 20.01 18.93 23.27 24.77 Z"/>
+    <path id="f8" d="M23.53 24.77 C26.79 18.93 30.28 12.98 33.54 7.14 L33.02 6.84 C29.76 12.69 26.53 18.78 23.27 24.63 Z"/>
+    <path id="f9" d="M31.16 38.32 C27.03 36.69 19.77 36.69 15.64 38.32 L15.86 38.88 C19.99 37.25 26.81 37.25 30.94 38.88 Z"/>
+    <path id="f10" d="M23.27 24.63 C20.49 29.68 17.49 34.82 14.71 39.87 L15.23 40.16 C18.02 35.11 20.75 29.83 23.53 24.77 Z"/>
+    <path id="f11" d="M23.27 24.77 C26.05 29.83 28.78 35.11 31.57 40.16 L32.09 39.87 C29.31 34.82 26.31 29.68 23.53 24.63 Z"/>
+    <path id="f12" d="M28.11 32.77 C25.63 31.66 21.17 31.66 18.69 32.77 L18.93 33.31 C21.41 32.21 25.39 32.21 27.87 33.31 Z"/>
+    <path id="f13" d="M37.63 32.01 C34.83 32.64 31.55 35.75 30.76 38.52 L31.34 38.68 C32.13 35.92 34.96 33.23 37.77 32.59 Z"/>
+    <path id="f14" d="M9.03 32.59 C11.84 33.23 14.67 35.92 15.46 38.68 L16.04 38.52 C15.25 35.75 11.97 32.64 9.17 32.01 Z"/>
+    <path id="f15" d="M23.17 6.01 C21.32 8.2 17.63 9.48 14.81 8.91 L14.69 9.49 C17.51 10.07 21.77 8.59 23.63 6.39 Z"/>
+    <path id="f16" d="M23.17 6.39 C25.03 8.59 29.29 10.07 32.11 9.49 L31.99 8.91 C29.17 9.48 25.49 8.2 23.63 6.01 Z"/>
+    <path id="f17" d="M14.46 9.14 C13.95 11.67 11.62 14.25 9.16 15.01 L9.34 15.59 C11.8 14.82 14.53 11.79 15.04 9.26 Z"/>
+    <path id="f18" d="M31.76 9.26 C32.27 11.79 35 14.82 37.46 15.59 L37.64 15.01 C35.18 14.25 32.85 11.67 32.34 9.14 Z"/>
+    <path id="f19" d="M13.94 28.95 C11.76 30.3 9.51 31.69 7.33 33.04 L7.65 33.55 C9.83 32.2 12.08 30.81 14.26 29.46 Z"/>
+    <path id="f20" d="M32.54 29.46 C34.72 30.81 36.97 32.2 39.15 33.55 L39.47 33.04 C37.29 31.69 35.04 30.3 32.86 28.95 Z"/>
+    <path id="f21" d="M32.6 28.92 C30.97 29.52 28.65 31.41 27.74 32.88 L28.25 33.2 C29.16 31.72 31.17 30.08 32.8 29.48 Z"/>
+    <path id="f22" d="M14 29.48 C15.63 30.08 17.64 31.72 18.55 33.2 L19.07 32.88 C18.15 31.41 15.83 29.52 14.2 28.92 Z"/>
+    <path id="f23" d="M23.2 13.28 C21.86 14.48 19.58 14.94 17.88 14.34 L17.68 14.91 C19.38 15.5 22.26 14.93 23.6 13.72 Z"/>
+    <path id="f24" d="M23.2 13.72 C24.54 14.93 27.42 15.5 29.12 14.91 L28.92 14.34 C27.23 14.94 24.94 14.48 23.6 13.28 Z"/>
+    <path id="f25" d="M8.63 26.93 C9.34 28.39 9.43 30.68 8.82 32.19 L9.38 32.41 C9.98 30.9 9.88 28.13 9.17 26.67 Z"/>
+    <path id="f26" d="M37.63 26.67 C36.92 28.13 36.82 30.9 37.42 32.41 L37.98 32.19 C37.37 30.68 37.46 28.39 38.17 26.93 Z"/>
+    <path id="f27" d="M17.49 14.56 C17.1 16.24 15.57 17.84 13.92 18.31 L14.08 18.89 C15.74 18.42 17.69 16.37 18.07 14.69 Z"/>
+    <path id="f28" d="M28.73 14.69 C29.11 16.37 31.06 18.42 32.72 18.89 L32.88 18.31 C31.23 17.84 29.7 16.24 29.32 14.56 Z"/>
+    <path id="f29" d="M37.14 17.17 C38.02 15.95 38.92 14.68 39.79 13.46 L39.3 13.11 C38.43 14.34 37.53 15.6 36.66 16.83 Z"/>
+    <path id="f30" d="M10.14 16.83 C9.27 15.6 8.37 14.34 7.5 13.11 L7.01 13.46 C7.88 14.68 8.78 15.95 9.66 17.17 Z"/>
+    <path id="f31" d="M25.79 28.59 C24.55 28.16 22.25 28.16 21.01 28.59 L21.2 29.15 C22.44 28.73 24.36 28.73 25.6 29.15 Z"/>
+    <path id="f32" d="M23.34 24.84 C24.72 25.46 26.09 26.25 27.48 26.87 L27.72 26.33 C26.34 25.7 24.85 25.19 23.46 24.56 Z"/>
+    <path id="f33" d="M23.34 24.56 C21.95 25.19 20.46 25.7 19.08 26.33 L19.32 26.87 C20.71 26.25 22.08 25.46 23.46 24.84 Z"/>
+    <path id="f34" d="M23.48 24.83 C24.73 24.07 26.1 23.42 27.36 22.66 L27.04 22.14 C25.79 22.9 24.58 23.81 23.32 24.57 Z"/>
+    <path id="f35" d="M23.48 24.57 C22.22 23.81 21.01 22.9 19.76 22.14 L19.45 22.66 C20.7 23.42 22.07 24.07 23.32 24.83 Z"/>
+    <path id="f36" d="M39 24.4 C40.06 24.4 41.14 24.4 42.2 24.4 L42.2 23.8 C41.14 23.8 40.06 23.8 39 23.8 Z"/>
+    <path id="f37" d="M7.8 23.8 C6.74 23.8 5.66 23.8 4.6 23.8 L4.6 24.4 C5.66 24.4 6.74 24.4 7.8 24.4 Z"/>
+    <path id="f38" d="M22.65 24.7 C22.65 24.29 22.99 23.95 23.4 23.95 C23.81 23.95 24.15 24.29 24.15 24.7 C24.15 25.11 23.81 25.45 23.4 25.45 C22.99 25.45 22.65 25.11 22.65 24.7 Z"/>
+    <path id="f39" d="M25.44 20.55 C25.56 21.5 26.61 22.83 27.49 23.18 L27.71 22.62 C26.82 22.27 26.15 21.42 26.03 20.48 Z"/>
+    <path id="f40" d="M20.77 20.48 C20.65 21.42 19.98 22.27 19.09 22.62 L19.31 23.18 C20.19 22.83 21.24 21.5 21.36 20.55 Z"/>
+    <path id="f41" d="M27.05 26.04 C26.24 26.49 25.39 27.94 25.4 28.87 L26 28.87 C25.99 27.93 26.53 27.01 27.35 26.56 Z"/>
+    <path id="f42" d="M19.46 26.56 C20.27 27.01 20.81 27.93 20.8 28.87 L21.4 28.87 C21.41 27.94 20.56 26.49 19.75 26.04 Z"/>
+    <path id="f43" d="M23.26 20.34 C22.61 20.69 21.84 20.66 21.23 20.26 L20.9 20.77 C21.52 21.16 22.9 21.21 23.54 20.86 Z"/>
+    <path id="f44" d="M23.26 20.86 C23.9 21.21 25.28 21.16 25.9 20.77 L25.57 20.26 C24.96 20.66 24.19 20.69 23.54 20.34 Z"/>
+    <path id="f45" d="M22.95 24.7 C22.95 24.45 23.15 24.25 23.4 24.25 C23.65 24.25 23.85 24.45 23.85 24.7 C23.85 24.95 23.65 25.15 23.4 25.15 C23.15 25.15 22.95 24.95 22.95 24.7 Z"/>
+    <clipPath id="k0"><use href="#f0"/></clipPath>
+    <clipPath id="k1"><use href="#f1"/></clipPath>
+    <clipPath id="k2"><use href="#f2"/></clipPath>
+    <clipPath id="k3"><use href="#f3"/></clipPath>
+    <clipPath id="k4"><use href="#f4"/></clipPath>
+    <clipPath id="k5"><use href="#f5"/></clipPath>
+    <clipPath id="k6"><use href="#f6"/></clipPath>
+    <clipPath id="k7"><use href="#f7"/></clipPath>
+    <clipPath id="k8"><use href="#f8"/></clipPath>
+    <clipPath id="k9"><use href="#f9"/></clipPath>
+    <clipPath id="k10"><use href="#f10"/></clipPath>
+    <clipPath id="k11"><use href="#f11"/></clipPath>
+    <clipPath id="k12"><use href="#f12"/></clipPath>
+    <clipPath id="k13"><use href="#f13"/></clipPath>
+    <clipPath id="k14"><use href="#f14"/></clipPath>
+    <clipPath id="k15"><use href="#f15"/></clipPath>
+    <clipPath id="k16"><use href="#f16"/></clipPath>
+    <clipPath id="k17"><use href="#f17"/></clipPath>
+    <clipPath id="k18"><use href="#f18"/></clipPath>
+    <clipPath id="k19"><use href="#f19"/></clipPath>
+    <clipPath id="k20"><use href="#f20"/></clipPath>
+    <clipPath id="k21"><use href="#f21"/></clipPath>
+    <clipPath id="k22"><use href="#f22"/></clipPath>
+    <clipPath id="k23"><use href="#f23"/></clipPath>
+    <clipPath id="k24"><use href="#f24"/></clipPath>
+    <clipPath id="k25"><use href="#f25"/></clipPath>
+    <clipPath id="k26"><use href="#f26"/></clipPath>
+    <clipPath id="k27"><use href="#f27"/></clipPath>
+    <clipPath id="k28"><use href="#f28"/></clipPath>
+    <clipPath id="k29"><use href="#f29"/></clipPath>
+    <clipPath id="k30"><use href="#f30"/></clipPath>
+    <clipPath id="k31"><use href="#f31"/></clipPath>
+    <clipPath id="k32"><use href="#f32"/></clipPath>
+    <clipPath id="k33"><use href="#f33"/></clipPath>
+    <clipPath id="k34"><use href="#f34"/></clipPath>
+    <clipPath id="k35"><use href="#f35"/></clipPath>
+    <clipPath id="k36"><use href="#f36"/></clipPath>
+    <clipPath id="k37"><use href="#f37"/></clipPath>
+    <clipPath id="k38"><use href="#f38"/></clipPath>
+    <clipPath id="k39"><use href="#f39"/></clipPath>
+    <clipPath id="k40"><use href="#f40"/></clipPath>
+    <clipPath id="k41"><use href="#f41"/></clipPath>
+    <clipPath id="k42"><use href="#f42"/></clipPath>
+    <clipPath id="k43"><use href="#f43"/></clipPath>
+    <clipPath id="k44"><use href="#f44"/></clipPath>
+    <clipPath id="k45"><use href="#f45"/></clipPath>
+  </defs>
+  <g class="traits">
+    <use href="#f0" class="tp1"/>
+  </g>
+  <use href="#f0" class="p1"/>
+  <g clip-path="url(#k0)"><use href="#f0" class="dedans tp1 de0"/></g>
+  <g class="traits">
+    <use href="#f1" class="tp3"/>
+  </g>
+  <use href="#f1" class="p3"/>
+  <g clip-path="url(#k1)"><use href="#f1" class="dedans tp3 de1"/></g>
+  <g class="traits">
+    <use href="#f2" class="tp2"/>
+    <use href="#f3" class="tp2"/>
+    <use href="#f6" class="tp2"/>
+    <use href="#f7" class="tp2"/>
+    <use href="#f8" class="tp2"/>
+    <use href="#f9" class="tp2"/>
+    <use href="#f10" class="tp2"/>
+    <use href="#f11" class="tp2"/>
+    <use href="#f12" class="tp2"/>
+    <use href="#f13" class="tp2"/>
+    <use href="#f14" class="tp2"/>
+    <use href="#f15" class="tp2"/>
+    <use href="#f16" class="tp2"/>
+    <use href="#f17" class="tp2"/>
+    <use href="#f18" class="tp2"/>
+    <use href="#f19" class="tp2"/>
+    <use href="#f20" class="tp2"/>
+    <use href="#f21" class="tp2"/>
+    <use href="#f22" class="tp2"/>
+    <use href="#f23" class="tp2"/>
+    <use href="#f24" class="tp2"/>
+    <use href="#f25" class="tp2"/>
+    <use href="#f26" class="tp2"/>
+    <use href="#f27" class="tp2"/>
+    <use href="#f28" class="tp2"/>
+    <use href="#f31" class="tp2"/>
+    <use href="#f32" class="tp2"/>
+    <use href="#f33" class="tp2"/>
+    <use href="#f34" class="tp2"/>
+    <use href="#f35" class="tp2"/>
+    <use href="#f36" class="tp2"/>
+    <use href="#f37" class="tp2"/>
+    <use href="#f38" class="tp2"/>
+    <use href="#f39" class="tp2"/>
+    <use href="#f40" class="tp2"/>
+    <use href="#f41" class="tp2"/>
+    <use href="#f42" class="tp2"/>
+    <use href="#f43" class="tp2"/>
+    <use href="#f44" class="tp2"/>
+  </g>
+  <use href="#f2" class="p2"/>
+  <use href="#f3" class="p2"/>
+  <use href="#f6" class="p2"/>
+  <use href="#f7" class="p2"/>
+  <use href="#f8" class="p2"/>
+  <use href="#f9" class="p2"/>
+  <use href="#f10" class="p2"/>
+  <use href="#f11" class="p2"/>
+  <use href="#f12" class="p2"/>
+  <use href="#f13" class="p2"/>
+  <use href="#f14" class="p2"/>
+  <use href="#f15" class="p2"/>
+  <use href="#f16" class="p2"/>
+  <use href="#f17" class="p2"/>
+  <use href="#f18" class="p2"/>
+  <use href="#f19" class="p2"/>
+  <use href="#f20" class="p2"/>
+  <use href="#f21" class="p2"/>
+  <use href="#f22" class="p2"/>
+  <use href="#f23" class="p2"/>
+  <use href="#f24" class="p2"/>
+  <use href="#f25" class="p2"/>
+  <use href="#f26" class="p2"/>
+  <use href="#f27" class="p2"/>
+  <use href="#f28" class="p2"/>
+  <use href="#f31" class="p2"/>
+  <use href="#f32" class="p2"/>
+  <use href="#f33" class="p2"/>
+  <use href="#f34" class="p2"/>
+  <use href="#f35" class="p2"/>
+  <use href="#f36" class="p2"/>
+  <use href="#f37" class="p2"/>
+  <use href="#f38" class="p2"/>
+  <use href="#f39" class="p2"/>
+  <use href="#f40" class="p2"/>
+  <use href="#f41" class="p2"/>
+  <use href="#f42" class="p2"/>
+  <use href="#f43" class="p2"/>
+  <use href="#f44" class="p2"/>
+  <g clip-path="url(#k2)"><use href="#f2" class="dedans tp2"/></g>
+  <g clip-path="url(#k3)"><use href="#f3" class="dedans tp2"/></g>
+  <g clip-path="url(#k6)"><use href="#f6" class="dedans tp2"/></g>
+  <g clip-path="url(#k7)"><use href="#f7" class="dedans tp2"/></g>
+  <g clip-path="url(#k8)"><use href="#f8" class="dedans tp2"/></g>
+  <g clip-path="url(#k9)"><use href="#f9" class="dedans tp2"/></g>
+  <g clip-path="url(#k10)"><use href="#f10" class="dedans tp2"/></g>
+  <g clip-path="url(#k11)"><use href="#f11" class="dedans tp2"/></g>
+  <g clip-path="url(#k12)"><use href="#f12" class="dedans tp2"/></g>
+  <g clip-path="url(#k13)"><use href="#f13" class="dedans tp2"/></g>
+  <g clip-path="url(#k14)"><use href="#f14" class="dedans tp2"/></g>
+  <g clip-path="url(#k15)"><use href="#f15" class="dedans tp2"/></g>
+  <g clip-path="url(#k16)"><use href="#f16" class="dedans tp2"/></g>
+  <g clip-path="url(#k17)"><use href="#f17" class="dedans tp2"/></g>
+  <g clip-path="url(#k18)"><use href="#f18" class="dedans tp2"/></g>
+  <g clip-path="url(#k19)"><use href="#f19" class="dedans tp2"/></g>
+  <g clip-path="url(#k20)"><use href="#f20" class="dedans tp2"/></g>
+  <g clip-path="url(#k21)"><use href="#f21" class="dedans tp2"/></g>
+  <g clip-path="url(#k22)"><use href="#f22" class="dedans tp2"/></g>
+  <g clip-path="url(#k23)"><use href="#f23" class="dedans tp2"/></g>
+  <g clip-path="url(#k24)"><use href="#f24" class="dedans tp2"/></g>
+  <g clip-path="url(#k25)"><use href="#f25" class="dedans tp2"/></g>
+  <g clip-path="url(#k26)"><use href="#f26" class="dedans tp2"/></g>
+  <g clip-path="url(#k27)"><use href="#f27" class="dedans tp2"/></g>
+  <g clip-path="url(#k28)"><use href="#f28" class="dedans tp2"/></g>
+  <g clip-path="url(#k31)"><use href="#f31" class="dedans tp2"/></g>
+  <g clip-path="url(#k32)"><use href="#f32" class="dedans tp2"/></g>
+  <g clip-path="url(#k33)"><use href="#f33" class="dedans tp2"/></g>
+  <g clip-path="url(#k34)"><use href="#f34" class="dedans tp2"/></g>
+  <g clip-path="url(#k35)"><use href="#f35" class="dedans tp2"/></g>
+  <g clip-path="url(#k36)"><use href="#f36" class="dedans tp2"/></g>
+  <g clip-path="url(#k37)"><use href="#f37" class="dedans tp2"/></g>
+  <g clip-path="url(#k38)"><use href="#f38" class="dedans tp2"/></g>
+  <g clip-path="url(#k39)"><use href="#f39" class="dedans tp2"/></g>
+  <g clip-path="url(#k40)"><use href="#f40" class="dedans tp2"/></g>
+  <g clip-path="url(#k41)"><use href="#f41" class="dedans tp2"/></g>
+  <g clip-path="url(#k42)"><use href="#f42" class="dedans tp2"/></g>
+  <g clip-path="url(#k43)"><use href="#f43" class="dedans tp2"/></g>
+  <g clip-path="url(#k44)"><use href="#f44" class="dedans tp2"/></g>
+  <g class="traits">
+    <use href="#f29" class="tp2"/>
+    <use href="#f30" class="tp2"/>
+    <use href="#f4" class="tp0"/>
+    <use href="#f5" class="tp0"/>
+    <use href="#f45" class="tp4"/>
+  </g>
+  <use href="#f4" class="p0"/>
+  <use href="#f5" class="p0"/>
+  <use href="#f29" class="p2"/>
+  <use href="#f30" class="p2"/>
+  <use href="#f45" class="p4"/>
+  <g clip-path="url(#k4)"><use href="#f4" class="dedans tp0 de4"/></g>
+  <g clip-path="url(#k5)"><use href="#f5" class="dedans tp0 de5"/></g>
+  <g clip-path="url(#k29)"><use href="#f29" class="dedans tp2"/></g>
+  <g clip-path="url(#k30)"><use href="#f30" class="dedans tp2"/></g>
+  <g clip-path="url(#k45)"><use href="#f45" class="dedans tp4"/></g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 47 47" class="u" data-place="642 591">
+  <!-- Contours de départ : tracé à la main ; pièces, traits, couleurs et place repris sur les cartes. -->
+  <style>
+    .c { --p0: #16130f; --p0-trait: #fff }
+    .u { --p0: url(#u); --p0-trait: #16130f }
+    .r { --p0: url(#r); --p0-trait: #16130f }
+    .m { --p0: url(#m); --p0-trait: #16130f }
+    .p0 { fill: var(--p0) } .tp0 { stroke: var(--p0-trait) }
+    .traits { fill: none; stroke-width: 0.7; stroke-linejoin: miter; stroke-miterlimit: 5 }
+    .joint { fill: #16130f } .c .joint { fill: #fff }
+    .joint-nb { display: none } .c .joint-nb { display: inline; fill: #16130f }
+    .c .traits { stroke-width: 1.44 }
+    .joint-b { fill: none } .c .joint-b { fill: #16130f }
+    .dedans { fill: none; stroke-width: 2.3; stroke-linejoin: miter } .c .dedans { stroke-width: 0.6 }
+    path { clip-rule: evenodd }
+    path { fill-rule: evenodd }
+  </style>
+  <defs>
+    <linearGradient id="u" gradientUnits="userSpaceOnUse" x1="1.9" y1="45.0" x2="44.5" y2="2.4"><stop offset="0.056" stop-color="#3e5563"/><stop offset="0.17" stop-color="#455e6e"/><stop offset="0.28" stop-color="#748e9e"/><stop offset="0.39" stop-color="#9eb6c7"/><stop offset="0.5" stop-color="#c4dfee"/><stop offset="0.61" stop-color="#a6becf"/><stop offset="0.72" stop-color="#829bac"/><stop offset="0.83" stop-color="#506979"/><stop offset="0.94" stop-color="#3e5664"/></linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="1.9" y1="45.0" x2="44.5" y2="2.4"><stop offset="0.056" stop-color="#73602c"/><stop offset="0.17" stop-color="#7e6933"/><stop offset="0.28" stop-color="#a28b53"/><stop offset="0.39" stop-color="#c1aa6d"/><stop offset="0.5" stop-color="#dfc682"/><stop offset="0.61" stop-color="#c7af72"/><stop offset="0.72" stop-color="#ac965c"/><stop offset="0.83" stop-color="#86703b"/><stop offset="0.94" stop-color="#73602d"/></linearGradient>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="1.9" y1="45.0" x2="44.5" y2="2.4"><stop offset="0.056" stop-color="#a62616"/><stop offset="0.17" stop-color="#ae311b"/><stop offset="0.28" stop-color="#c05225"/><stop offset="0.39" stop-color="#d77627"/><stop offset="0.5" stop-color="#ee9830"/><stop offset="0.61" stop-color="#db7d27"/><stop offset="0.72" stop-color="#c65e26"/><stop offset="0.83" stop-color="#b3381f"/><stop offset="0.94" stop-color="#a62617"/></linearGradient>
+    <path id="f0" d="M23.2 11.9 L26.7 15.4 L43.25 3.65 L31.5 20.2 L35 23.7 L31.5 27.2 L43.25 43.75 L26.7 32 L23.2 35.5 L19.7 32 L3.15 43.75 L14.9 27.2 L11.4 23.7 L14.9 20.2 L3.15 3.65 L19.7 15.4 Z M23.2 20.6 L26.3 23.7 L23.2 26.8 L20.1 23.7 Z"/>
+    <path id="f1" d="M23.2 39.11 L26.98 35.33 L35.3 41.23 C31.74 43.69 27.52 45 23.2 45 C18.88 45 14.66 43.69 11.1 41.23 L19.42 35.33 Z"/>
+    <path id="f2" d="M23.2 8.29 L19.42 12.07 L11.1 6.17 C14.66 3.71 18.88 2.4 23.2 2.4 C27.52 2.4 31.74 3.71 35.3 6.17 L26.98 12.07 Z"/>
+    <path id="f3" d="M7.79 23.7 L11.57 27.48 L5.67 35.8 C3.21 32.24 1.9 28.02 1.9 23.7 C1.9 19.38 3.21 15.16 5.67 11.6 L11.57 19.92 Z"/>
+    <path id="f4" d="M38.61 23.7 L34.83 19.92 L40.73 11.6 C43.19 15.16 44.5 19.38 44.5 23.7 C44.5 28.02 43.19 32.24 40.73 35.8 L34.83 27.48 Z"/>
+    <clipPath id="k0"><use href="#f0"/></clipPath>
+    <clipPath id="k1"><use href="#f1"/></clipPath>
+    <clipPath id="k2"><use href="#f2"/></clipPath>
+    <clipPath id="k3"><use href="#f3"/></clipPath>
+    <clipPath id="k4"><use href="#f4"/></clipPath>
+  </defs>
+  <g class="traits">
+    <use href="#f0" class="tp0"/>
+    <use href="#f1" class="tp0"/>
+    <use href="#f2" class="tp0"/>
+    <use href="#f3" class="tp0"/>
+    <use href="#f4" class="tp0"/>
+  </g>
+  <use href="#f0" class="p0"/>
+  <use href="#f1" class="p0"/>
+  <use href="#f2" class="p0"/>
+  <use href="#f3" class="p0"/>
+  <use href="#f4" class="p0"/>
+  <g clip-path="url(#k0)"><use href="#f0" class="dedans tp0"/></g>
+  <g clip-path="url(#k1)"><use href="#f1" class="dedans tp0"/></g>
+  <g clip-path="url(#k2)"><use href="#f2" class="dedans tp0"/></g>
+  <g clip-path="url(#k3)"><use href="#f3" class="dedans tp0"/></g>
+  <g clip-path="url(#k4)"><use href="#f4" class="dedans tp0"/></g>
+</svg>
