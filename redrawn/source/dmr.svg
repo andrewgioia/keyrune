@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 46" class="u" data-place="630 592">
+  <!-- Contours de départ : Keyrune ; pièces, traits, couleurs et place repris sur les cartes. -->
+  <style>
+    .c { --p0: #16130f; --p0-trait: #fff; --p1: #16130f; --p1-trait: #fff; --p2: #16130f; --p2-trait: #fff; --p3: #16130f; --p3-trait: #fff; --p4: #16130f; --p4-trait: #fff; --p5: #16130f; --p5-trait: #fff; --p6: #16130f; --p6-trait: #fff; --p7: #16130f; --p7-trait: #fff; --p8: #16130f; --p8-trait: #fff }
+    .u { --t1: url(#u1); --t2: url(#u2); --t3: url(#u3); --t4: url(#u4); --t5: url(#u5); --t6: url(#u6); --t8: url(#u8); --t9: url(#u9); --p0: url(#u); --p0-trait: #16130f; --p1: var(--t1); --p1-trait: #16130f; --p2: var(--t2); --p2-trait: #16130f; --p3: var(--t3); --p3-trait: #16130f; --p4: var(--t4); --p4-trait: #16130f; --p5: var(--t5); --p5-trait: #16130f; --p6: var(--t6); --p6-trait: #16130f; --p7: var(--t8); --p7-trait: #16130f; --p8: var(--t9); --p8-trait: #16130f }
+    .r { --t1: url(#r1); --t2: url(#r2); --t3: url(#r3); --t4: url(#r4); --t5: url(#r5); --t6: url(#r6); --t8: url(#r8); --t9: url(#r9); --p0: url(#r); --p0-trait: #16130f; --p1: var(--t1); --p1-trait: #16130f; --p2: var(--t2); --p2-trait: #16130f; --p3: var(--t3); --p3-trait: #16130f; --p4: var(--t4); --p4-trait: #16130f; --p5: var(--t5); --p5-trait: #16130f; --p6: var(--t6); --p6-trait: #16130f; --p7: var(--t8); --p7-trait: #16130f; --p8: var(--t9); --p8-trait: #16130f }
+    .m { --t1: url(#m1); --t2: url(#m2); --t3: url(#m3); --t4: url(#m4); --t5: url(#m5); --t6: url(#m6); --t8: url(#m8); --t9: url(#m9); --p0: url(#m); --p0-trait: #16130f; --p1: var(--t1); --p1-trait: #16130f; --p2: var(--t2); --p2-trait: #16130f; --p3: var(--t3); --p3-trait: #16130f; --p4: var(--t4); --p4-trait: #16130f; --p5: var(--t5); --p5-trait: #16130f; --p6: var(--t6); --p6-trait: #16130f; --p7: var(--t8); --p7-trait: #16130f; --p8: var(--t9); --p8-trait: #16130f }
+    .p0 { fill: var(--p0) } .tp0 { stroke: var(--p0-trait) }
+    .p1 { fill: var(--p1) } .tp1 { stroke: var(--p1-trait) }
+    .p2 { fill: var(--p2) } .tp2 { stroke: var(--p2-trait) }
+    .p3 { fill: var(--p3) } .tp3 { stroke: var(--p3-trait) }
+    .p4 { fill: var(--p4) } .tp4 { stroke: var(--p4-trait) }
+    .p5 { fill: var(--p5) } .tp5 { stroke: var(--p5-trait) }
+    .p6 { fill: var(--p6) } .tp6 { stroke: var(--p6-trait) }
+    .p7 { fill: var(--p7) } .tp7 { stroke: var(--p7-trait) }
+    .p8 { fill: var(--p8) } .tp8 { stroke: var(--p8-trait) }
+    .traits { fill: none; stroke-width: 3.4; stroke-linejoin: miter; stroke-miterlimit: 5 }
+    .joint { fill: #16130f } .c .joint { fill: #fff }
+    .joint-nb { display: none } .c .joint-nb { display: inline; fill: #16130f }
+    .c .traits { stroke-width: 3.94 }
+    .joint-b { fill: none } .c .joint-b { fill: #16130f }
+    .dedans { fill: none; stroke-width: 0.38; stroke-linejoin: miter } .c .dedans { stroke-width: 0.24 }
+    path { clip-rule: evenodd }
+    path { fill-rule: evenodd }
+  </style>
+  <defs>
+    <linearGradient id="u" gradientUnits="userSpaceOnUse" x1="3.9" y1="23.1" x2="61.9" y2="23.1"><stop offset="0.056" stop-color="#6d8797"/><stop offset="0.17" stop-color="#758fa0"/><stop offset="0.28" stop-color="#768fa0"/><stop offset="0.39" stop-color="#95adbf"/><stop offset="0.5" stop-color="#b7d1e1"/><stop offset="0.61" stop-color="#95adbf"/><stop offset="0.72" stop-color="#768fa0"/><stop offset="0.83" stop-color="#758fa0"/><stop offset="0.94" stop-color="#6d8797"/></linearGradient>
+    <linearGradient id="u1" gradientUnits="userSpaceOnUse" x1="37.9" y1="12.1" x2="51.2" y2="12.1"><stop offset="0.1" stop-color="#8da5b6"/><stop offset="0.3" stop-color="#7e98a9"/><stop offset="0.5" stop-color="#657e8f"/><stop offset="0.7" stop-color="#47606f"/><stop offset="0.9" stop-color="#47606f"/></linearGradient>
+    <linearGradient id="u2" gradientUnits="userSpaceOnUse" x1="13.3" y1="10.2" x2="29.3" y2="14.0"><stop offset="0.056" stop-color="#364954"/><stop offset="0.17" stop-color="#3c525f"/><stop offset="0.28" stop-color="#425a69"/><stop offset="0.39" stop-color="#536c7b"/><stop offset="0.5" stop-color="#657e8e"/><stop offset="0.61" stop-color="#7993a4"/><stop offset="0.72" stop-color="#8ba3b5"/><stop offset="0.83" stop-color="#7c96a7"/><stop offset="0.94" stop-color="#698292"/></linearGradient>
+    <linearGradient id="u3" gradientUnits="userSpaceOnUse" x1="36.3" y1="32.2" x2="60.0" y2="32.2"><stop offset="0.056" stop-color="#57707f"/><stop offset="0.17" stop-color="#7690a1"/><stop offset="0.28" stop-color="#97aec0"/><stop offset="0.39" stop-color="#b0c9d9"/><stop offset="0.5" stop-color="#c4dfee"/><stop offset="0.61" stop-color="#b0c9d9"/><stop offset="0.72" stop-color="#97aec0"/><stop offset="0.83" stop-color="#7690a1"/><stop offset="0.94" stop-color="#57707f"/></linearGradient>
+    <linearGradient id="u4" gradientUnits="userSpaceOnUse" x1="5.8" y1="32.2" x2="29.5" y2="32.2"><stop offset="0.056" stop-color="#516a79"/><stop offset="0.17" stop-color="#718a9b"/><stop offset="0.28" stop-color="#90a8ba"/><stop offset="0.39" stop-color="#aac3d3"/><stop offset="0.5" stop-color="#c0dbea"/><stop offset="0.61" stop-color="#aac3d3"/><stop offset="0.72" stop-color="#90a8ba"/><stop offset="0.83" stop-color="#718a9b"/><stop offset="0.94" stop-color="#516a79"/></linearGradient>
+    <linearGradient id="u5" gradientUnits="userSpaceOnUse" x1="14.1" y1="15.3" x2="14.1" y2="31.9"><stop offset="0.056" stop-color="#3c525f"/><stop offset="0.17" stop-color="#415a68"/><stop offset="0.28" stop-color="#536c7b"/><stop offset="0.39" stop-color="#678090"/><stop offset="0.5" stop-color="#7892a3"/><stop offset="0.61" stop-color="#869fb0"/><stop offset="0.72" stop-color="#758e9f"/><stop offset="0.83" stop-color="#637c8c"/><stop offset="0.94" stop-color="#4f6878"/></linearGradient>
+    <linearGradient id="u6" gradientUnits="userSpaceOnUse" x1="51.8" y1="15.3" x2="51.8" y2="31.9"><stop offset="0.056" stop-color="#3d5360"/><stop offset="0.17" stop-color="#425a69"/><stop offset="0.28" stop-color="#526b7b"/><stop offset="0.39" stop-color="#637c8c"/><stop offset="0.5" stop-color="#748d9e"/><stop offset="0.61" stop-color="#849dae"/><stop offset="0.72" stop-color="#8da5b6"/><stop offset="0.83" stop-color="#7a94a5"/><stop offset="0.94" stop-color="#6b8494"/></linearGradient>
+    <linearGradient id="u8" gradientUnits="userSpaceOnUse" x1="39.9" y1="25.1" x2="47.3" y2="25.1"><stop offset="0.1" stop-color="#506979"/><stop offset="0.3" stop-color="#7a94a5"/><stop offset="0.5" stop-color="#99b0c2"/><stop offset="0.7" stop-color="#a4bccd"/><stop offset="0.9" stop-color="#a4bccd"/></linearGradient>
+    <linearGradient id="u9" gradientUnits="userSpaceOnUse" x1="18.6" y1="25.1" x2="26.0" y2="25.1"><stop offset="0.056" stop-color="#849daf"/><stop offset="0.17" stop-color="#97aec0"/><stop offset="0.28" stop-color="#acc5d5"/><stop offset="0.39" stop-color="#a2b9cb"/><stop offset="0.5" stop-color="#92a9bb"/><stop offset="0.61" stop-color="#819aab"/><stop offset="0.72" stop-color="#708a9b"/><stop offset="0.83" stop-color="#597282"/><stop offset="0.94" stop-color="#425b6a"/></linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="3.9" y1="23.1" x2="61.9" y2="23.1"><stop offset="0.056" stop-color="#a48e55"/><stop offset="0.17" stop-color="#aa945a"/><stop offset="0.28" stop-color="#aa945b"/><stop offset="0.39" stop-color="#c0a96c"/><stop offset="0.5" stop-color="#d8bf7e"/><stop offset="0.61" stop-color="#c0a96c"/><stop offset="0.72" stop-color="#aa945b"/><stop offset="0.83" stop-color="#aa945a"/><stop offset="0.94" stop-color="#a48e55"/></linearGradient>
+    <linearGradient id="r1" gradientUnits="userSpaceOnUse" x1="37.9" y1="12.1" x2="51.2" y2="12.1"><stop offset="0.1" stop-color="#bda569"/><stop offset="0.3" stop-color="#b19b60"/><stop offset="0.5" stop-color="#a08951"/><stop offset="0.7" stop-color="#8f7742"/><stop offset="0.9" stop-color="#8f7742"/></linearGradient>
+    <linearGradient id="r2" gradientUnits="userSpaceOnUse" x1="13.3" y1="10.2" x2="29.3" y2="14.0"><stop offset="0.056" stop-color="#6a592a"/><stop offset="0.17" stop-color="#76622d"/><stop offset="0.28" stop-color="#86703b"/><stop offset="0.39" stop-color="#967e49"/><stop offset="0.5" stop-color="#a38c54"/><stop offset="0.61" stop-color="#b09a5f"/><stop offset="0.72" stop-color="#bca468"/><stop offset="0.83" stop-color="#ae985e"/><stop offset="0.94" stop-color="#9f8851"/></linearGradient>
+    <linearGradient id="r3" gradientUnits="userSpaceOnUse" x1="36.3" y1="32.2" x2="60.0" y2="32.2"><stop offset="0.056" stop-color="#957d48"/><stop offset="0.17" stop-color="#ab955b"/><stop offset="0.28" stop-color="#c0a96c"/><stop offset="0.39" stop-color="#d0b779"/><stop offset="0.5" stop-color="#dfc682"/><stop offset="0.61" stop-color="#d0b779"/><stop offset="0.72" stop-color="#c0a96c"/><stop offset="0.83" stop-color="#ab955b"/><stop offset="0.94" stop-color="#957d48"/></linearGradient>
+    <linearGradient id="r4" gradientUnits="userSpaceOnUse" x1="5.8" y1="32.2" x2="29.5" y2="32.2"><stop offset="0.056" stop-color="#8c7640"/><stop offset="0.17" stop-color="#a38d55"/><stop offset="0.28" stop-color="#bba468"/><stop offset="0.39" stop-color="#cdb476"/><stop offset="0.5" stop-color="#ddc481"/><stop offset="0.61" stop-color="#cdb476"/><stop offset="0.72" stop-color="#bba468"/><stop offset="0.83" stop-color="#a38d55"/><stop offset="0.94" stop-color="#8c7640"/></linearGradient>
+    <linearGradient id="r5" gradientUnits="userSpaceOnUse" x1="14.1" y1="15.3" x2="14.1" y2="31.9"><stop offset="0.056" stop-color="#7c6731"/><stop offset="0.17" stop-color="#88723d"/><stop offset="0.28" stop-color="#977f49"/><stop offset="0.39" stop-color="#a28b53"/><stop offset="0.5" stop-color="#ac965c"/><stop offset="0.61" stop-color="#b59f64"/><stop offset="0.72" stop-color="#aa945a"/><stop offset="0.83" stop-color="#9f8851"/><stop offset="0.94" stop-color="#947c47"/></linearGradient>
+    <linearGradient id="r6" gradientUnits="userSpaceOnUse" x1="51.8" y1="15.3" x2="51.8" y2="31.9"><stop offset="0.056" stop-color="#806b35"/><stop offset="0.17" stop-color="#8a743e"/><stop offset="0.28" stop-color="#98814b"/><stop offset="0.39" stop-color="#a38c54"/><stop offset="0.5" stop-color="#a9935a"/><stop offset="0.61" stop-color="#af995f"/><stop offset="0.72" stop-color="#b29c61"/><stop offset="0.83" stop-color="#a48e55"/><stop offset="0.94" stop-color="#9c854e"/></linearGradient>
+    <linearGradient id="r8" gradientUnits="userSpaceOnUse" x1="39.9" y1="25.1" x2="47.3" y2="25.1"><stop offset="0.1" stop-color="#8f7843"/><stop offset="0.3" stop-color="#b29b61"/><stop offset="0.5" stop-color="#c7ae71"/><stop offset="0.7" stop-color="#c7af71"/><stop offset="0.9" stop-color="#c7af71"/></linearGradient>
+    <linearGradient id="r9" gradientUnits="userSpaceOnUse" x1="18.6" y1="25.1" x2="26.0" y2="25.1"><stop offset="0.056" stop-color="#b49e63"/><stop offset="0.17" stop-color="#c2aa6e"/><stop offset="0.28" stop-color="#d0b779"/><stop offset="0.39" stop-color="#c8b072"/><stop offset="0.5" stop-color="#bca569"/><stop offset="0.61" stop-color="#af985e"/><stop offset="0.72" stop-color="#a79158"/><stop offset="0.83" stop-color="#977f49"/><stop offset="0.94" stop-color="#7f6a35"/></linearGradient>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="3.9" y1="23.1" x2="61.9" y2="23.1"><stop offset="0.056" stop-color="#be4a25"/><stop offset="0.17" stop-color="#bf5025"/><stop offset="0.28" stop-color="#be4e25"/><stop offset="0.39" stop-color="#ce6827"/><stop offset="0.5" stop-color="#e28929"/><stop offset="0.61" stop-color="#ce6827"/><stop offset="0.72" stop-color="#be4e25"/><stop offset="0.83" stop-color="#bf5025"/><stop offset="0.94" stop-color="#be4a25"/></linearGradient>
+    <linearGradient id="m1" gradientUnits="userSpaceOnUse" x1="37.9" y1="12.1" x2="51.2" y2="12.1"><stop offset="0.1" stop-color="#c75f26"/><stop offset="0.3" stop-color="#bd4a25"/><stop offset="0.5" stop-color="#b53a20"/><stop offset="0.7" stop-color="#ad2f1b"/><stop offset="0.9" stop-color="#a82918"/></linearGradient>
+    <linearGradient id="m2" gradientUnits="userSpaceOnUse" x1="13.3" y1="10.2" x2="29.3" y2="14.0"><stop offset="0.056" stop-color="#851b12"/><stop offset="0.17" stop-color="#9a1d13"/><stop offset="0.28" stop-color="#a72717"/><stop offset="0.39" stop-color="#ae311b"/><stop offset="0.5" stop-color="#b63c20"/><stop offset="0.61" stop-color="#bf4f25"/><stop offset="0.72" stop-color="#ca6326"/><stop offset="0.83" stop-color="#c15726"/><stop offset="0.94" stop-color="#bd4624"/></linearGradient>
+    <linearGradient id="m3" gradientUnits="userSpaceOnUse" x1="36.3" y1="32.2" x2="60.0" y2="32.2"><stop offset="0.056" stop-color="#af321c"/><stop offset="0.17" stop-color="#be4b25"/><stop offset="0.28" stop-color="#d16b27"/><stop offset="0.39" stop-color="#df8527"/><stop offset="0.5" stop-color="#ee9830"/><stop offset="0.61" stop-color="#df8527"/><stop offset="0.72" stop-color="#d16b27"/><stop offset="0.83" stop-color="#be4b25"/><stop offset="0.94" stop-color="#af321c"/></linearGradient>
+    <linearGradient id="m4" gradientUnits="userSpaceOnUse" x1="5.8" y1="32.2" x2="29.5" y2="32.2"><stop offset="0.056" stop-color="#b3381f"/><stop offset="0.17" stop-color="#bf4f25"/><stop offset="0.28" stop-color="#d06b27"/><stop offset="0.39" stop-color="#dd8127"/><stop offset="0.5" stop-color="#ea932e"/><stop offset="0.61" stop-color="#dd8127"/><stop offset="0.72" stop-color="#d06b27"/><stop offset="0.83" stop-color="#bf4f25"/><stop offset="0.94" stop-color="#b3381f"/></linearGradient>
+    <linearGradient id="m5" gradientUnits="userSpaceOnUse" x1="14.1" y1="15.3" x2="14.1" y2="31.9"><stop offset="0.056" stop-color="#9d1e13"/><stop offset="0.17" stop-color="#a92b19"/><stop offset="0.28" stop-color="#b2371e"/><stop offset="0.39" stop-color="#bc4524"/><stop offset="0.5" stop-color="#c05426"/><stop offset="0.61" stop-color="#c75f26"/><stop offset="0.72" stop-color="#bf5125"/><stop offset="0.83" stop-color="#ba4223"/><stop offset="0.94" stop-color="#b0341d"/></linearGradient>
+    <linearGradient id="m6" gradientUnits="userSpaceOnUse" x1="51.8" y1="15.3" x2="51.8" y2="31.9"><stop offset="0.056" stop-color="#a01e13"/><stop offset="0.17" stop-color="#ab2d1a"/><stop offset="0.28" stop-color="#b53b20"/><stop offset="0.39" stop-color="#bd4724"/><stop offset="0.5" stop-color="#bf5225"/><stop offset="0.61" stop-color="#c45c26"/><stop offset="0.72" stop-color="#ca6327"/><stop offset="0.83" stop-color="#c05426"/><stop offset="0.94" stop-color="#bd4924"/></linearGradient>
+    <linearGradient id="m8" gradientUnits="userSpaceOnUse" x1="39.9" y1="25.1" x2="47.3" y2="25.1"><stop offset="0.1" stop-color="#b2371e"/><stop offset="0.3" stop-color="#c96226"/><stop offset="0.5" stop-color="#db7e27"/><stop offset="0.7" stop-color="#d77627"/><stop offset="0.9" stop-color="#d77627"/></linearGradient>
+    <linearGradient id="m9" gradientUnits="userSpaceOnUse" x1="18.6" y1="25.1" x2="26.0" y2="25.1"><stop offset="0.056" stop-color="#c05326"/><stop offset="0.17" stop-color="#c86126"/><stop offset="0.28" stop-color="#d67427"/><stop offset="0.39" stop-color="#d26d27"/><stop offset="0.5" stop-color="#c96226"/><stop offset="0.61" stop-color="#c05526"/><stop offset="0.72" stop-color="#bc4624"/><stop offset="0.83" stop-color="#b4391f"/><stop offset="0.94" stop-color="#ab2d1a"/></linearGradient>
+    <path id="f0" d="M32.920 12.840 C30.820 14.220 28.580 15.689 26.470 17.069 C26.470 22.539 26.470 28.070 26.470 33.550 C28.580 36.470 30.820 39.390 32.920 42.310 C35.030 39.390 37.270 36.470 39.380 33.550 C39.380 28.070 39.380 22.539 39.380 17.069 C37.270 15.689 35.030 14.220 32.920 12.840 Z"/>
+    <path id="f1" d="M38.300 15.477 C40.310 16.797 42.434 18.273 44.434 19.583 C46.344 17.083 48.700 14.766 51.190 12.806 C48.240 8.956 43.763 6.010 39.023 4.670 C37.463 8.060 37.220 11.927 38.300 15.477 Z"/>
+    <path id="f2" d="M27.550 15.477 C25.540 16.797 23.416 18.273 21.416 19.583 C19.506 17.083 17.150 14.766 14.660 12.806 C17.610 8.956 22.087 6.010 26.827 4.670 C28.387 8.060 28.630 11.927 27.550 15.477 Z"/>
+    <path id="f3" d="M47.662 28.130 C45.142 29.450 42.822 31.264 40.762 33.204 C38.852 35.004 36.917 37.280 35.557 39.510 C39.127 36.640 43.752 34.631 48.252 33.701 C51.952 32.951 56.141 32.787 59.881 33.297 C59.381 30.327 57.952 27.170 55.882 24.920 C53.112 25.670 50.182 26.790 47.662 28.130 Z"/>
+    <path id="f4" d="M18.188 28.130 C20.708 29.450 23.028 31.264 25.088 33.204 C26.998 35.004 28.933 37.280 30.293 39.510 C26.723 36.640 22.098 34.631 17.598 33.701 C13.898 32.951 9.709 32.787 5.969 33.297 C6.469 30.327 7.898 27.170 9.968 24.920 C12.738 25.670 15.668 26.790 18.188 28.130 Z"/>
+    <path id="f5" d="M4.080 23.538 C11.520 24.198 19.070 27.710 24.750 32.430 C22.320 29.060 19.720 25.111 17.280 21.741 C14.670 19.201 11.523 16.770 8.263 15.090 C6.313 17.510 4.890 20.568 4.080 23.538 Z"/>
+    <path id="f6" d="M61.770 23.538 C54.330 24.198 46.780 27.710 41.100 32.430 C43.530 29.060 46.130 25.111 48.570 21.741 C51.180 19.201 54.327 16.770 57.587 15.090 C59.537 17.510 60.960 20.568 61.770 23.538 Z"/>
+    <path id="f7" d="M32.920 11.945 C31.310 12.985 29.639 14.094 28.029 15.144 C28.929 11.674 28.468 7.788 26.978 4.508 C28.848 4.038 31.000 3.790 32.920 3.790 C34.850 3.790 37.002 4.038 38.862 4.508 C37.382 7.788 36.921 11.674 37.821 15.144 C36.211 14.094 34.540 12.985 32.920 11.945 Z"/>
+    <path id="f8" d="M39.534 17.178 C39.534 22.228 39.616 28.070 39.616 33.120 C42.086 29.690 44.900 25.645 47.370 22.215 C44.890 20.595 42.004 18.788 39.534 17.178 Z"/>
+    <path id="f9" d="M26.316 17.178 C26.316 22.228 26.234 28.070 26.234 33.120 C23.764 29.690 20.950 25.645 18.480 22.215 C20.960 20.595 23.846 18.788 26.316 17.178 Z"/>
+    <clipPath id="k0"><use href="#f0"/></clipPath>
+    <clipPath id="k1"><use href="#f1"/></clipPath>
+    <clipPath id="k2"><use href="#f2"/></clipPath>
+    <clipPath id="k3"><use href="#f3"/></clipPath>
+    <clipPath id="k4"><use href="#f4"/></clipPath>
+    <clipPath id="k5"><use href="#f5"/></clipPath>
+    <clipPath id="k6"><use href="#f6"/></clipPath>
+    <clipPath id="k7"><use href="#f7"/></clipPath>
+    <clipPath id="k8"><use href="#f8"/></clipPath>
+    <clipPath id="k9"><use href="#f9"/></clipPath>
+    <clipPath id="b1"><path d="M-9 -9 H75 V55 H-9 Z M38.95 4.61 L39.61 2.07 L37.07 1.40 L36.40 3.94 Z"/></clipPath>
+    <clipPath id="b2"><path d="M-9 -9 H75 V55 H-9 Z M26.90 4.61 L26.22 2.07 L28.76 1.39 L29.44 3.93 Z"/></clipPath>
+    <clipPath id="b7"><path d="M-9 -9 H75 V55 H-9 Z M26.90 4.61 L26.15 1.80 L23.34 2.55 L24.09 5.36 Z M38.95 4.61 L39.68 1.80 L42.49 2.54 L41.75 5.35 Z"/></clipPath>
+  </defs>
+  <g class="traits">
+    <use href="#f0" class="tp0"/>
+    <use href="#f1" class="tp1" clip-path="url(#b1)"/>
+    <use href="#f2" class="tp2" clip-path="url(#b2)"/>
+    <use href="#f3" class="tp3"/>
+    <use href="#f4" class="tp4"/>
+    <use href="#f5" class="tp5"/>
+    <use href="#f6" class="tp6"/>
+    <use href="#f7" class="tp0" clip-path="url(#b7)"/>
+    <use href="#f8" class="tp7"/>
+    <use href="#f9" class="tp8"/>
+  </g>
+  <use href="#f0" class="p0"/>
+  <use href="#f1" class="p1"/>
+  <use href="#f2" class="p2"/>
+  <use href="#f3" class="p3"/>
+  <use href="#f4" class="p4"/>
+  <use href="#f5" class="p5"/>
+  <use href="#f6" class="p6"/>
+  <use href="#f7" class="p0"/>
+  <use href="#f8" class="p7"/>
+  <use href="#f9" class="p8"/>
+  <g clip-path="url(#k0)"><use href="#f0" class="dedans tp0"/></g>
+  <g clip-path="url(#k1)"><use href="#f1" class="dedans tp1"/></g>
+  <g clip-path="url(#k2)"><use href="#f2" class="dedans tp2"/></g>
+  <g clip-path="url(#k3)"><use href="#f3" class="dedans tp3"/></g>
+  <g clip-path="url(#k4)"><use href="#f4" class="dedans tp4"/></g>
+  <g clip-path="url(#k5)"><use href="#f5" class="dedans tp5"/></g>
+  <g clip-path="url(#k6)"><use href="#f6" class="dedans tp6"/></g>
+  <g clip-path="url(#k7)"><use href="#f7" class="dedans tp0"/></g>
+  <g clip-path="url(#k8)"><use href="#f8" class="dedans tp7"/></g>
+  <g clip-path="url(#k9)"><use href="#f9" class="dedans tp8"/></g>
+</svg>

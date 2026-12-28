@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 46" class="u" data-place="636 593">
+  <!-- Contours de départ : Keyrune ; pièces, traits, couleurs et place repris sur les cartes. -->
+  <style>
+    .c { --p0: #16130f; --p0-trait: #fff }
+    .u { --p0: url(#u); --p0-trait: #16130f }
+    .r { --p0: url(#r); --p0-trait: #16130f }
+    .m { --p0: url(#m); --p0-trait: #16130f }
+    .p0 { fill: var(--p0) } .tp0 { stroke: var(--p0-trait) }
+    svg { --pousse: 0.2 } .c { --pousse: 0 } .c .p0, .u .p0, .r .p0, .m .p0 { stroke-width: var(--pousse); stroke-miterlimit: 5 } .p0 { stroke: var(--p0); stroke-width: 0 }
+    .traits { fill: none; stroke-width: 2.98; stroke-linejoin: miter; stroke-miterlimit: 5 }
+    .joint { fill: #16130f } .c .joint { fill: #fff }
+    .joint-nb { display: none } .c .joint-nb { display: inline; fill: #16130f }
+    .joint-b { fill: none } .c .joint-b { fill: #16130f }
+    .dedans { fill: none; stroke-width: 0; stroke-linejoin: miter } .c .dedans { stroke-width: 0.2 }
+    path { clip-rule: evenodd }
+    path { fill-rule: evenodd }
+  </style>
+  <defs>
+    <linearGradient id="u" gradientUnits="userSpaceOnUse" x1="3.9" y1="23.0" x2="46.5" y2="23.0"><stop offset="0.056" stop-color="#657e8e"/><stop offset="0.17" stop-color="#8aa3b4"/><stop offset="0.28" stop-color="#a5bdce"/><stop offset="0.39" stop-color="#b6cfdf"/><stop offset="0.5" stop-color="#c4dfee"/><stop offset="0.61" stop-color="#aec7d7"/><stop offset="0.72" stop-color="#9ab1c3"/><stop offset="0.83" stop-color="#7d97a8"/><stop offset="0.94" stop-color="#5e7787"/></linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="3.9" y1="23.0" x2="46.5" y2="23.0"><stop offset="0.056" stop-color="#967e49"/><stop offset="0.17" stop-color="#b29c61"/><stop offset="0.28" stop-color="#c6ae71"/><stop offset="0.39" stop-color="#d3ba7b"/><stop offset="0.5" stop-color="#dfc682"/><stop offset="0.61" stop-color="#ceb577"/><stop offset="0.72" stop-color="#bea76a"/><stop offset="0.83" stop-color="#a89259"/><stop offset="0.94" stop-color="#917a44"/></linearGradient>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="3.9" y1="23.0" x2="46.5" y2="23.0"><stop offset="0.056" stop-color="#bd4624"/><stop offset="0.17" stop-color="#cb6527"/><stop offset="0.28" stop-color="#da7c27"/><stop offset="0.39" stop-color="#e48b2a"/><stop offset="0.5" stop-color="#ee9830"/><stop offset="0.61" stop-color="#df8427"/><stop offset="0.72" stop-color="#d57127"/><stop offset="0.83" stop-color="#c25926"/><stop offset="0.94" stop-color="#ba4223"/></linearGradient>
+    <path id="f0" d="M25.220 25.770 C24.700 25.770 24.210 25.795 23.690 25.805 C23.680 31.115 23.618 36.363 23.608 41.673 C17.028 41.683 10.470 41.764 3.880 41.754 C3.860 37.664 4.973 33.669 7.173 30.199 C7.283 29.949 7.572 29.700 7.452 29.410 C6.852 27.220 6.321 25.102 5.721 22.912 C7.871 23.522 9.898 24.151 12.038 24.771 C14.548 22.721 17.503 21.103 20.713 20.483 C21.243 14.913 21.880 9.640 22.420 4.070 C22.880 4.080 23.268 4.080 23.728 4.070 C23.738 9.520 23.672 14.680 23.682 20.130 C24.202 20.120 24.700 20.117 25.220 20.107 C25.740 20.117 26.238 20.120 26.758 20.130 C26.768 14.680 26.702 9.520 26.712 4.070 C27.172 4.080 27.560 4.080 28.020 4.070 C28.560 9.640 29.197 14.913 29.727 20.483 C32.937 21.103 35.892 22.721 38.402 24.771 C40.542 24.151 42.569 23.522 44.719 22.912 C44.119 25.102 43.588 27.220 42.988 29.410 C42.868 29.700 43.157 29.949 43.267 30.199 C45.467 33.669 46.580 37.664 46.560 41.754 C39.970 41.764 33.412 41.683 26.832 41.673 C26.822 36.363 26.760 31.115 26.750 25.805 C26.230 25.795 25.740 25.770 25.220 25.770 Z M33.916 37.639 C36.436 38.049 38.880 38.352 41.410 38.662 C40.720 36.312 39.797 34.009 38.477 31.929 C36.917 33.839 35.466 35.719 33.916 37.639 Z M29.506 26.106 C29.636 28.676 29.927 31.230 30.087 33.800 C32.117 32.330 33.999 30.778 35.969 29.228 C34.159 27.718 31.716 26.846 29.506 26.106 Z M20.934 26.106 C20.804 28.676 20.513 31.230 20.353 33.800 C18.323 32.330 16.441 30.778 14.471 29.228 C16.281 27.718 18.724 26.846 20.934 26.106 Z M16.524 37.639 C14.004 38.049 11.560 38.352 9.030 38.662 C9.720 36.312 10.643 34.009 11.963 31.929 C13.523 33.839 14.974 35.719 16.524 37.639 Z"/>
+    <clipPath id="k0"><use href="#f0"/></clipPath>
+  </defs>
+  <g class="traits">
+    <use href="#f0" class="tp0"/>
+  </g>
+  <use href="#f0" class="p0"/>
+  <g clip-path="url(#k0)"><use href="#f0" class="dedans tp0"/></g>
+</svg>

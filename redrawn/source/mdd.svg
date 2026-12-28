@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 46" class="u" data-place="646 591">
+  <!-- L'œil d'Agamotto sur un grimoire fermé d'une sangle (outils/devoiles.py) -->
+  <style>
+    .u { --teinte: url(#u); --plein: #536c78 } .r { --teinte: url(#r); --plein: #887440 } .m { --teinte: url(#m); --plein: #b23624 }
+    .nc, .c .nu { display: none } .c .nc { display: inline }
+    .n { fill: #16130f } .b { fill: #fff } .t { fill: var(--teinte) } .p { fill: var(--plein) }
+    .tn, .tb { fill: none; stroke: #16130f; stroke-miterlimit: 8 } .tb { stroke: #fff }
+  </style>
+  <defs>
+    <linearGradient id="u" gradientUnits="userSpaceOnUse" x1="3.2" y1="24" x2="37.5" y2="24"><stop offset="0.06" stop-color="#627b8b"/><stop offset="0.17" stop-color="#7b95a6"/><stop offset="0.28" stop-color="#96adbf"/><stop offset="0.39" stop-color="#afc8d8"/><stop offset="0.5" stop-color="#c4dfee"/><stop offset="0.61" stop-color="#afc8d8"/><stop offset="0.72" stop-color="#96adbf"/><stop offset="0.83" stop-color="#7b95a6"/><stop offset="0.94" stop-color="#627b8b"/></linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="3.2" y1="24" x2="37.5" y2="24"><stop offset="0.06" stop-color="#947c47"/><stop offset="0.17" stop-color="#a79158"/><stop offset="0.28" stop-color="#bba468"/><stop offset="0.39" stop-color="#ceb577"/><stop offset="0.5" stop-color="#dfc682"/><stop offset="0.61" stop-color="#ceb577"/><stop offset="0.72" stop-color="#bba468"/><stop offset="0.83" stop-color="#a79158"/><stop offset="0.94" stop-color="#947c47"/></linearGradient>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="3.2" y1="24" x2="37.5" y2="24"><stop offset="0.06" stop-color="#bc4424"/><stop offset="0.17" stop-color="#c15826"/><stop offset="0.28" stop-color="#d36e27"/><stop offset="0.39" stop-color="#df8527"/><stop offset="0.5" stop-color="#ee9830"/><stop offset="0.61" stop-color="#df8527"/><stop offset="0.72" stop-color="#d36e27"/><stop offset="0.83" stop-color="#c15826"/><stop offset="0.94" stop-color="#bc4424"/></linearGradient>
+    <path id="fond" d="M3.30 2.00 H37.40 V14.10 H38.40 V19.85 H39.55 V27.20 H38.40 V32.50 H37.40 V44.00 H3.30 V32.50 H2.15 V14.10 H3.30 Z"/>
+    <path id="plaques" d="M10.45 2.85 H30.25 L36.55 7.90 V14.10 H4.15 V7.90 Z M10.45 43.15 H30.25 L36.55 38.10 V32.50 H4.15 V38.10 Z"/>
+    <path id="oeil" d="M13.36 23.1 C15.45 19.98 17.84 18.58 20.225 18.58 C22.61 18.58 25.00 19.98 27.09 23.1 C25.00 26.22 22.61 27.62 20.225 27.62 C17.84 27.62 15.45 26.22 13.36 23.1 Z"/>
+    <path id="blanc" d="M14.25 23.1 C15.77 20.76 17.51 19.38 20.225 19.38 C22.94 19.38 24.68 20.76 26.20 23.1 C24.68 25.44 22.94 26.82 20.225 26.82 C17.51 26.82 15.77 25.44 14.25 23.1 Z"/>
+  </defs>
+  <use href="#fond" class="n"/>
+  <use href="#fond" class="tn" stroke-width="0.2"/>
+  <use href="#plaques" class="t nu"/>
+  <use href="#plaques" class="b nc"/>
+  <use href="#plaques" class="tn" stroke-width="1.4"/>
+  <circle cx="20.35" cy="22.85" r="14.79" class="n"/>
+  <circle cx="20.35" cy="22.85" r="13.59" class="p nu"/>
+  <circle cx="20.35" cy="22.85" r="13.59" class="b nc"/>
+  <circle cx="20.35" cy="22.85" r="10.24" class="n"/>
+  <circle cx="20.35" cy="22.85" r="9.02" class="t nu"/>
+  <circle cx="20.35" cy="22.85" r="9.02" class="b nc"/>
+  <use href="#oeil" class="n"/>
+  <use href="#oeil" class="tn" stroke-width="0.82"/>
+  <use href="#blanc" class="b"/>
+  <ellipse cx="20.225" cy="23.1" rx="3.81" ry="4.50" class="n"/>
+</svg>

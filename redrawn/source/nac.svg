@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43 46" class="u" data-place="645 591">
+  <!-- Un T devant un triangle ondulé : une dent de requin (outils/devoiles.py) -->
+  <style>
+    .u { --teinte: url(#u); --plein: #536c78 } .r { --teinte: url(#r); --plein: #887440 } .m { --teinte: url(#m); --plein: #b23624 }
+    .nc, .c .nu { display: none } .c .nc { display: inline }
+    .n { fill: #16130f } .b { fill: #fff } .t { fill: var(--teinte) } .p { fill: var(--plein) }
+    .tn, .tb { fill: none; stroke: #16130f; stroke-miterlimit: 8 } .tb { stroke: #fff }
+  </style>
+  <defs>
+    <linearGradient id="u" gradientUnits="userSpaceOnUse" x1="4" y1="24" x2="39" y2="24"><stop offset="0.06" stop-color="#627b8b"/><stop offset="0.17" stop-color="#7b95a6"/><stop offset="0.28" stop-color="#96adbf"/><stop offset="0.39" stop-color="#afc8d8"/><stop offset="0.5" stop-color="#c4dfee"/><stop offset="0.61" stop-color="#afc8d8"/><stop offset="0.72" stop-color="#96adbf"/><stop offset="0.83" stop-color="#7b95a6"/><stop offset="0.94" stop-color="#627b8b"/></linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="4" y1="24" x2="39" y2="24"><stop offset="0.06" stop-color="#947c47"/><stop offset="0.17" stop-color="#a79158"/><stop offset="0.28" stop-color="#bba468"/><stop offset="0.39" stop-color="#ceb577"/><stop offset="0.5" stop-color="#dfc682"/><stop offset="0.61" stop-color="#ceb577"/><stop offset="0.72" stop-color="#bba468"/><stop offset="0.83" stop-color="#a79158"/><stop offset="0.94" stop-color="#947c47"/></linearGradient>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="4" y1="24" x2="39" y2="24"><stop offset="0.06" stop-color="#bc4424"/><stop offset="0.17" stop-color="#c15826"/><stop offset="0.28" stop-color="#d36e27"/><stop offset="0.39" stop-color="#df8527"/><stop offset="0.5" stop-color="#ee9830"/><stop offset="0.61" stop-color="#df8527"/><stop offset="0.72" stop-color="#d36e27"/><stop offset="0.83" stop-color="#c15826"/><stop offset="0.94" stop-color="#bc4424"/></linearGradient>
+    <path id="aileron" d="M5.77 12.45 C5.77 15.29 6.5 17.98 6.98 19.42 C9.19 25.16 11.93 30.28 15.2 34.19 C15.96 35.08 17.2 36.45 17.66 36.88 C18.97 38.12 19.94 38.93 20.74 39.49 C21.54 40.03 24.55 41.83 24.67 41.83 C24.99 41.93 25.97 42.45 26.57 42.71 C26.63 42.53 27.13 39.67 27.33 38.79 C27.95 36.08 29.1 32.79 30.1 30.83 C30.84 29.39 32.02 27.35 33.58 24.8 C35.09 22.33 35.83 21.12 36.7 19.37 C37.42 17.93 38.05 16.43 38.15 12.45 Z"/>
+    <clipPath id="daileron"><use href="#aileron"/></clipPath>
+    <path id="te" d="M33.28 2.49 C32.44 2.54 31.67 2.79 30.02 3.54 C28.16 4.39 27.38 4.75 25.18 5.43 C23.47 5.97 22.54 6.14 21.33 6.14 C18.66 6.14 16.23 5.4 13 3.61 C11.8 2.94 11.47 2.79 10.82 2.61 C10.18 2.43 9.25 2.42 8.65 2.58 C7.8 2.82 6.86 3.44 6.18 4.2 C4.85 5.48 3.74 7.97 3.11 10.56 C2.77 11.85 2.58 12.55 3.11 13.1 C3.59 13.6 4.37 14.24 5.34 14.89 C8.05 15.54 11.19 15.79 13.95 15.89 C15.21 15.94 15.74 16.28 16.23 17.33 C17.05 20.67 19.76 27.14 23.39 31.77 C23.68 32.12 24.07 31.97 24.02 31.47 C23.73 28.49 24.31 24.4 25.62 20.52 C26.24 18.63 26.24 16.48 28.18 16.18 C30.31 15.94 34.67 15.64 37.57 14.84 C39.02 14.19 40.28 13.65 40.72 12.85 C41.1 12.15 40.76 11.06 40.33 9.51 C39.7 7.47 38.63 5.48 37.27 4.33 C36.85 3.93 35.93 3.19 35.32 2.84 C34.69 2.49 34.19 2.42 33.28 2.49 Z"/>
+    <clipPath id="dte"><use href="#te"/></clipPath>
+  </defs>
+  <use href="#aileron" class="tb nc" stroke-width="2.4"/>
+  <use href="#te" class="tb nc" stroke-width="2.4"/>
+  <use href="#aileron" class="tn" stroke-width="0.6"/>
+  <use href="#aileron" class="b"/>
+  <g clip-path="url(#daileron)">
+    <use href="#aileron" class="tn" stroke-width="2.9"/>
+  </g>
+  <use href="#te" class="tn" stroke-width="0.6"/>
+  <use href="#te" class="t nu"/>
+  <g clip-path="url(#dte)">
+    <use href="#te" class="tn nu" stroke-width="2.9"/>
+  </g>
+  <use href="#te" class="n nc"/>
+</svg>

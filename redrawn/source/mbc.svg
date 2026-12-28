@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 46" class="u" data-place="650 592">
+  <!-- Un point d'interrogation sur un écusson (outils/devoiles.py) -->
+  <style>
+    .u { --teinte: url(#u); --plein: #536c78 } .r { --teinte: url(#r); --plein: #887440 } .m { --teinte: url(#m); --plein: #b23624 }
+    .nc, .c .nu { display: none } .c .nc { display: inline }
+    .n { fill: #16130f } .b { fill: #fff } .t { fill: var(--teinte) } .p { fill: var(--plein) }
+    .tn, .tb { fill: none; stroke: #16130f; stroke-miterlimit: 8 } .tb { stroke: #fff }
+  </style>
+  <defs>
+    <linearGradient id="u" gradientUnits="userSpaceOnUse" x1="-0.5" y1="24" x2="42" y2="24"><stop offset="0.06" stop-color="#627b8b"/><stop offset="0.17" stop-color="#7b95a6"/><stop offset="0.28" stop-color="#96adbf"/><stop offset="0.39" stop-color="#afc8d8"/><stop offset="0.5" stop-color="#c4dfee"/><stop offset="0.61" stop-color="#afc8d8"/><stop offset="0.72" stop-color="#96adbf"/><stop offset="0.83" stop-color="#7b95a6"/><stop offset="0.94" stop-color="#627b8b"/></linearGradient>
+    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="-0.5" y1="24" x2="42" y2="24"><stop offset="0.06" stop-color="#947c47"/><stop offset="0.17" stop-color="#a79158"/><stop offset="0.28" stop-color="#bba468"/><stop offset="0.39" stop-color="#ceb577"/><stop offset="0.5" stop-color="#dfc682"/><stop offset="0.61" stop-color="#ceb577"/><stop offset="0.72" stop-color="#bba468"/><stop offset="0.83" stop-color="#a79158"/><stop offset="0.94" stop-color="#947c47"/></linearGradient>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="-0.5" y1="24" x2="42" y2="24"><stop offset="0.06" stop-color="#bc4424"/><stop offset="0.17" stop-color="#c15826"/><stop offset="0.28" stop-color="#d36e27"/><stop offset="0.39" stop-color="#df8527"/><stop offset="0.5" stop-color="#ee9830"/><stop offset="0.61" stop-color="#df8527"/><stop offset="0.72" stop-color="#d36e27"/><stop offset="0.83" stop-color="#c15826"/><stop offset="0.94" stop-color="#bc4424"/></linearGradient>
+    <path id="tout" d="M19.05 2 C25.78 2.18 31.52 3.96 36.14 6.42 C35.25 15.14 32.99 23.08 28.71 30.77 C26.33 35.06 22.97 39.76 19.05 43.98 C15.09 39.76 11.73 35.06 9.39 30.77 C5.13 23.08 2.81 15.14 1.95 6.42 C6.53 3.96 12.28 2.18 19.05 2 Z"/>
+    <path id="point" d="M19.86 5.62 C20.67 5.74 21.56 5.96 22.27 6.23 C27.4 8.13 30.23 12.78 29.01 18.03 C28.57 19.75 27.62 21.35 26.46 22.51 C25.85 23.12 25.18 23.89 24.48 24.43 C23.88 24.82 22.81 25.33 21.5 25.76 L21.47 27.76 L24.3 30.97 L18.93 36.79 L13.37 30.97 L17.14 27.76 L17.14 26.33 L14.65 22.23 C14.59 22.07 14.76 21.9 15.04 21.74 C18.47 19.78 19.22 19.29 19.76 18.75 C20.42 18.26 20.91 17.77 21.06 17.09 C21.22 16.33 21.14 13.64 20.83 13.08 C20.26 12.27 18.83 11.78 17.95 12.19 C17.11 12.57 16.43 13.8 16.17 15.38 C16.07 16 16.06 17.19 16.15 17.67 C16.23 18.1 16.19 18.28 15.98 18.39 L13.21 19.11 L8.72 10.51 C8.77 10.28 8.88 9.97 9.6 9.19 C10.83 7.85 11.65 7.23 12.84 6.67 C13.96 6.14 15.38 5.73 16.59 5.6 C17.63 5.46 19.25 5.53 19.86 5.62 Z"/>
+    <clipPath id="dedans"><use href="#tout"/></clipPath>
+    <clipPath id="trou"><use href="#point"/></clipPath>
+  </defs>
+  <use href="#tout" class="t nu"/>
+  <use href="#tout" class="n nc"/>
+  <g clip-path="url(#dedans)">
+    <use href="#tout" class="tn nu" stroke-width="2.9"/>
+    <use href="#tout" class="tb nc" stroke-width="2.4"/>
+  </g>
+  <use href="#point" class="b"/>
+  <g clip-path="url(#trou)">
+    <use href="#point" class="tn" stroke-width="2.1"/>
+  </g>
+</svg>
